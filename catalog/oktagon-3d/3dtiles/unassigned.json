@@ -1,0 +1,195 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "idovir-oktagon tools/build_3dtiles.py"
+  },
+  "schemaUri": "schema.json",
+  "metadata": {
+    "class": "project",
+    "properties": {
+      "project_id": "cmnlpavw901h7k27vp7suhcnw",
+      "project_title": "Oktagon",
+      "crs": "EPSG:4978",
+      "anchor_lon": 27.341462,
+      "anchor_lat": 37.938736,
+      "anchor_ellipsoidal_height": 54.52,
+      "placement_caveat": "The DSM is the modern surface. The Roman street level differs. The model base (glTF y = 0) is placed at this height. Heading is assumed 0. glTF is Y-up and right-handed. IDOVIR stores no heading, so the model -Z axis is assumed to point north."
+    }
+  },
+  "geometricError": 5.628,
+  "root": {
+    "transform": [
+      -0.45929248078984625,
+      0.8882850989912578,
+      0.0,
+      0.0,
+      -0.5461341444078147,
+      -0.2823815307877567,
+      0.7886686042831346,
+      0.0,
+      0.7005625692269414,
+      0.36222955978226645,
+      0.6148185363325447,
+      0.0,
+      4473986.459839,
+      2313298.222038,
+      3900116.736505,
+      1.0
+    ],
+    "boundingVolume": {
+      "box": [
+        -0.013,
+        -0.0478,
+        7.852,
+        1.9629,
+        0.0,
+        0.0,
+        0.0,
+        1.9628,
+        0.0,
+        0.0,
+        0.0,
+        0.4721
+      ]
+    },
+    "geometricError": 0.053,
+    "refine": "REPLACE",
+    "content": {
+      "uri": "../octagon-bulls-friez-ref34/octagon-bulls-friez-ref34_lod2.glb",
+      "boundingVolume": {
+        "box": [
+          -0.013,
+          -0.0477,
+          7.854,
+          1.9529,
+          0.0,
+          0.0,
+          0.0,
+          1.9527,
+          0.0,
+          0.0,
+          0.0,
+          0.4673
+        ]
+      },
+      "metadata": {
+        "class": "model_lod",
+        "properties": {
+          "part_id": "octagon-bulls-friez-ref34",
+          "title": "Octagon Bulls Friez",
+          "kind": "UNASSIGNED",
+          "resource_id": "cmoe4twd002knzfd5m9g5drfn",
+          "lod": 2,
+          "triangle_count": 12261,
+          "hausdorff_to_lod0": 0.0527
+        }
+      }
+    },
+    "children": [
+      {
+        "boundingVolume": {
+          "box": [
+            -0.013,
+            -0.0478,
+            7.852,
+            1.9629,
+            0.0,
+            0.0,
+            0.0,
+            1.9628,
+            0.0,
+            0.0,
+            0.0,
+            0.4721
+          ]
+        },
+        "geometricError": 0.02,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../octagon-bulls-friez-ref34/octagon-bulls-friez-ref34_lod1.glb",
+          "boundingVolume": {
+            "box": [
+              -0.013,
+              -0.0478,
+              7.8526,
+              1.9619,
+              0.0,
+              0.0,
+              0.0,
+              1.9618,
+              0.0,
+              0.0,
+              0.0,
+              0.4704
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "octagon-bulls-friez-ref34",
+              "title": "Octagon Bulls Friez",
+              "kind": "UNASSIGNED",
+              "resource_id": "cmoe4twd002knzfd5m9g5drfn",
+              "lod": 1,
+              "triangle_count": 61309,
+              "hausdorff_to_lod0": 0.0204
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.013,
+                -0.0478,
+                7.852,
+                1.9629,
+                0.0,
+                0.0,
+                0.0,
+                1.9628,
+                0.0,
+                0.0,
+                0.0,
+                0.4721
+              ]
+            },
+            "geometricError": 0.0,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../octagon-bulls-friez-ref34/octagon-bulls-friez-ref34_lod0.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.013,
+                  -0.0478,
+                  7.852,
+                  1.9598,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.9598,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.4711
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "octagon-bulls-friez-ref34",
+                  "title": "Octagon Bulls Friez",
+                  "kind": "UNASSIGNED",
+                  "resource_id": "cmoe4twd002knzfd5m9g5drfn",
+                  "lod": 0,
+                  "triangle_count": 245096,
+                  "hausdorff_to_lod0": 0.0
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

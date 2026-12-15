@@ -1,0 +1,198 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "idovir-oktagon tools/build_3dtiles.py"
+  },
+  "schemaUri": "schema.json",
+  "metadata": {
+    "class": "project",
+    "properties": {
+      "project_id": "cmnlpavw901h7k27vp7suhcnw",
+      "project_title": "Oktagon",
+      "crs": "EPSG:4978",
+      "anchor_lon": 27.341462,
+      "anchor_lat": 37.938736,
+      "anchor_ellipsoidal_height": 54.52,
+      "placement_caveat": "The DSM is the modern surface. The Roman street level differs. The model base (glTF y = 0) is placed at this height. Heading is assumed 0. glTF is Y-up and right-handed. IDOVIR stores no heading, so the model -Z axis is assumed to point north."
+    }
+  },
+  "geometricError": 22.361,
+  "root": {
+    "transform": [
+      -0.45929248078984625,
+      0.8882850989912578,
+      0.0,
+      0.0,
+      -0.5461341444078147,
+      -0.2823815307877567,
+      0.7886686042831346,
+      0.0,
+      0.7005625692269414,
+      0.36222955978226645,
+      0.6148185363325447,
+      0.0,
+      4473986.459839,
+      2313298.222038,
+      3900116.736505,
+      1.0
+    ],
+    "boundingVolume": {
+      "box": [
+        -0.0423,
+        0.0009,
+        7.6199,
+        5.7386,
+        0.0,
+        0.0,
+        0.0,
+        5.739,
+        0.0,
+        0.0,
+        0.0,
+        7.693
+      ]
+    },
+    "geometricError": 0.153,
+    "refine": "REPLACE",
+    "content": {
+      "uri": "../octagon/octagon_lod2.glb",
+      "boundingVolume": {
+        "box": [
+          -0.0423,
+          0.0009,
+          7.6199,
+          5.7376,
+          0.0,
+          0.0,
+          0.0,
+          5.738,
+          0.0,
+          0.0,
+          0.0,
+          7.692
+        ]
+      },
+      "metadata": {
+        "class": "model_lod",
+        "properties": {
+          "part_id": "octagon",
+          "title": "Octagon, complete reconstruction",
+          "kind": "BUILDING",
+          "resource_id": "cmq6hu73d007o01ub3ursh5b0",
+          "lod": 2,
+          "triangle_count": 99686,
+          "hausdorff_to_lod0": 0.1528,
+          "node_id": "cmnspl0o500opginvft6r52wr"
+        }
+      }
+    },
+    "children": [
+      {
+        "boundingVolume": {
+          "box": [
+            -0.0423,
+            0.0009,
+            7.6199,
+            5.7386,
+            0.0,
+            0.0,
+            0.0,
+            5.739,
+            0.0,
+            0.0,
+            0.0,
+            7.693
+          ]
+        },
+        "geometricError": 0.044,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../octagon/octagon_lod1.glb",
+          "boundingVolume": {
+            "box": [
+              -0.0423,
+              0.0009,
+              7.6199,
+              5.7376,
+              0.0,
+              0.0,
+              0.0,
+              5.738,
+              0.0,
+              0.0,
+              0.0,
+              7.692
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "octagon",
+              "title": "Octagon, complete reconstruction",
+              "kind": "BUILDING",
+              "resource_id": "cmq6hu73d007o01ub3ursh5b0",
+              "lod": 1,
+              "triangle_count": 500150,
+              "hausdorff_to_lod0": 0.0438,
+              "node_id": "cmnspl0o500opginvft6r52wr"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.0423,
+                0.0009,
+                7.6199,
+                5.7386,
+                0.0,
+                0.0,
+                0.0,
+                5.739,
+                0.0,
+                0.0,
+                0.0,
+                7.693
+              ]
+            },
+            "geometricError": 0.0,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../octagon/octagon_lod0.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.0423,
+                  0.0009,
+                  7.6199,
+                  5.7376,
+                  0.0,
+                  0.0,
+                  0.0,
+                  5.738,
+                  0.0,
+                  0.0,
+                  0.0,
+                  7.692
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "octagon",
+                  "title": "Octagon, complete reconstruction",
+                  "kind": "BUILDING",
+                  "resource_id": "cmq6hu73d007o01ub3ursh5b0",
+                  "lod": 0,
+                  "triangle_count": 2064374,
+                  "hausdorff_to_lod0": 0.0,
+                  "node_id": "cmnspl0o500opginvft6r52wr"
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

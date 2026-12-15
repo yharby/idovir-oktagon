@@ -1,0 +1,2335 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "idovir-oktagon tools/build_3dtiles.py"
+  },
+  "schemaUri": "schema.json",
+  "metadata": {
+    "class": "project",
+    "properties": {
+      "project_id": "cmnlpavw901h7k27vp7suhcnw",
+      "project_title": "Oktagon",
+      "crs": "EPSG:4978",
+      "anchor_lon": 27.341462,
+      "anchor_lat": 37.938736,
+      "anchor_ellipsoidal_height": 54.52,
+      "placement_caveat": "The DSM is the modern surface. The Roman street level differs. The model base (glTF y = 0) is placed at this height. Heading is assumed 0. glTF is Y-up and right-handed. IDOVIR stores no heading, so the model -Z axis is assumed to point north."
+    }
+  },
+  "geometricError": 22.221,
+  "root": {
+    "transform": [
+      -0.45929248078984625,
+      0.8882850989912578,
+      0.0,
+      0.0,
+      -0.5461341444078147,
+      -0.2823815307877567,
+      0.7886686042831346,
+      0.0,
+      0.7005625692269414,
+      0.36222955978226645,
+      0.6148185363325447,
+      0.0,
+      4473986.459839,
+      2313298.222038,
+      3900116.736505,
+      1.0
+    ],
+    "boundingVolume": {
+      "box": [
+        -0.0423,
+        0.0009,
+        7.5178,
+        5.7396,
+        0.0,
+        0.0,
+        0.0,
+        5.74,
+        0.0,
+        0.0,
+        0.0,
+        7.5918
+      ]
+    },
+    "geometricError": 22.221,
+    "refine": "ADD",
+    "children": [
+      {
+        "boundingVolume": {
+          "box": [
+            -0.0125,
+            -0.0478,
+            7.8931,
+            1.9643,
+            0.0,
+            0.0,
+            0.0,
+            1.9643,
+            0.0,
+            0.0,
+            0.0,
+            0.4239
+          ]
+        },
+        "geometricError": 0.106,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../octagon-bullfrieze/octagon-bullfrieze_lod2.glb",
+          "boundingVolume": {
+            "box": [
+              -0.0125,
+              -0.0478,
+              7.9002,
+              1.9633,
+              0.0,
+              0.0,
+              0.0,
+              1.9633,
+              0.0,
+              0.0,
+              0.0,
+              0.4159
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "octagon-bullfrieze",
+              "title": "Octagon Bullfrieze",
+              "kind": "COMPONENT",
+              "resource_id": "cmq2ajhp900w601t8kn3cn78e",
+              "lod": 2,
+              "triangle_count": 10794,
+              "hausdorff_to_lod0": 0.1064,
+              "node_id": "cmq2amoww00ww01t81wgtm9pf",
+              "variant_id": "cmq2apkxs00xq01t85fwup3xa",
+              "work_state_id": "cmq2apky700xr01t84mjnctzn",
+              "rating_geometry": "MUCH",
+              "rating_surface": "MUCH",
+              "rating_coloring": "SOME"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.0125,
+                -0.0478,
+                7.8931,
+                1.9643,
+                0.0,
+                0.0,
+                0.0,
+                1.9643,
+                0.0,
+                0.0,
+                0.0,
+                0.4239
+              ]
+            },
+            "geometricError": 0.037,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../octagon-bullfrieze/octagon-bullfrieze_lod1.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.0125,
+                  -0.0478,
+                  7.8879,
+                  1.9568,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.9567,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.4178
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "octagon-bullfrieze",
+                  "title": "Octagon Bullfrieze",
+                  "kind": "COMPONENT",
+                  "resource_id": "cmq2ajhp900w601t8kn3cn78e",
+                  "lod": 1,
+                  "triangle_count": 23271,
+                  "hausdorff_to_lod0": 0.0369,
+                  "node_id": "cmq2amoww00ww01t81wgtm9pf",
+                  "variant_id": "cmq2apkxs00xq01t85fwup3xa",
+                  "work_state_id": "cmq2apky700xr01t84mjnctzn",
+                  "rating_geometry": "MUCH",
+                  "rating_surface": "MUCH",
+                  "rating_coloring": "SOME"
+                }
+              }
+            },
+            "children": [
+              {
+                "boundingVolume": {
+                  "box": [
+                    -0.0125,
+                    -0.0478,
+                    7.8931,
+                    1.9643,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.9643,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.4239
+                  ]
+                },
+                "geometricError": 0.0,
+                "refine": "REPLACE",
+                "content": {
+                  "uri": "../octagon-bullfrieze/octagon-bullfrieze_lod0.glb",
+                  "boundingVolume": {
+                    "box": [
+                      -0.0125,
+                      -0.0478,
+                      7.8882,
+                      1.9511,
+                      0.0,
+                      0.0,
+                      0.0,
+                      1.9511,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.4098
+                    ]
+                  },
+                  "metadata": {
+                    "class": "model_lod",
+                    "properties": {
+                      "part_id": "octagon-bullfrieze",
+                      "title": "Octagon Bullfrieze",
+                      "kind": "COMPONENT",
+                      "resource_id": "cmq2ajhp900w601t8kn3cn78e",
+                      "lod": 0,
+                      "triangle_count": 135708,
+                      "hausdorff_to_lod0": 0.0,
+                      "node_id": "cmq2amoww00ww01t81wgtm9pf",
+                      "variant_id": "cmq2apkxs00xq01t85fwup3xa",
+                      "work_state_id": "cmq2apky700xr01t84mjnctzn",
+                      "rating_geometry": "MUCH",
+                      "rating_surface": "MUCH",
+                      "rating_coloring": "SOME"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -0.013,
+            -0.0478,
+            6.3182,
+            3.6717,
+            0.0,
+            0.0,
+            0.0,
+            3.6717,
+            0.0,
+            0.0,
+            0.0,
+            2.2877
+          ]
+        },
+        "geometricError": 0.355,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../coloumn/coloumn_lod2.glb",
+          "boundingVolume": {
+            "box": [
+              -0.006,
+              -0.0548,
+              6.3826,
+              3.5995,
+              0.0,
+              0.0,
+              0.0,
+              3.5995,
+              0.0,
+              0.0,
+              0.0,
+              2.2061
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "coloumn",
+              "title": "7R Coloumn",
+              "kind": "COMPONENT",
+              "resource_id": "cmoe4twie02kqzfd54t9na324",
+              "lod": 2,
+              "triangle_count": 17160,
+              "hausdorff_to_lod0": 0.3549,
+              "node_id": "cmoe5a12e02mrzfd5wdabsyja",
+              "variant_id": "cmoe5pte102puzfd5qjlhjn1b",
+              "work_state_id": "cmoe5ptg502pvzfd5gmpiycg6",
+              "rating_geometry": "COMPLETE",
+              "rating_surface": "MUCH",
+              "rating_coloring": "SOME"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.013,
+                -0.0478,
+                6.3182,
+                3.6717,
+                0.0,
+                0.0,
+                0.0,
+                3.6717,
+                0.0,
+                0.0,
+                0.0,
+                2.2877
+              ]
+            },
+            "geometricError": 0.031,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../coloumn/coloumn_lod1.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.013,
+                  -0.0478,
+                  6.3182,
+                  3.6707,
+                  0.0,
+                  0.0,
+                  0.0,
+                  3.6707,
+                  0.0,
+                  0.0,
+                  0.0,
+                  2.2867
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "coloumn",
+                  "title": "7R Coloumn",
+                  "kind": "COMPONENT",
+                  "resource_id": "cmoe4twie02kqzfd54t9na324",
+                  "lod": 1,
+                  "triangle_count": 84249,
+                  "hausdorff_to_lod0": 0.031,
+                  "node_id": "cmoe5a12e02mrzfd5wdabsyja",
+                  "variant_id": "cmoe5pte102puzfd5qjlhjn1b",
+                  "work_state_id": "cmoe5ptg502pvzfd5gmpiycg6",
+                  "rating_geometry": "COMPLETE",
+                  "rating_surface": "MUCH",
+                  "rating_coloring": "SOME"
+                }
+              }
+            },
+            "children": [
+              {
+                "boundingVolume": {
+                  "box": [
+                    -0.013,
+                    -0.0478,
+                    6.3182,
+                    3.6717,
+                    0.0,
+                    0.0,
+                    0.0,
+                    3.6717,
+                    0.0,
+                    0.0,
+                    0.0,
+                    2.2877
+                  ]
+                },
+                "geometricError": 0.0,
+                "refine": "REPLACE",
+                "content": {
+                  "uri": "../coloumn/coloumn_lod0.glb",
+                  "boundingVolume": {
+                    "box": [
+                      -0.013,
+                      -0.0478,
+                      6.3186,
+                      3.6688,
+                      0.0,
+                      0.0,
+                      0.0,
+                      3.6687,
+                      0.0,
+                      0.0,
+                      0.0,
+                      2.2862
+                    ]
+                  },
+                  "metadata": {
+                    "class": "model_lod",
+                    "properties": {
+                      "part_id": "coloumn",
+                      "title": "7R Coloumn",
+                      "kind": "COMPONENT",
+                      "resource_id": "cmoe4twie02kqzfd54t9na324",
+                      "lod": 0,
+                      "triangle_count": 336154,
+                      "hausdorff_to_lod0": 0.0,
+                      "node_id": "cmoe5a12e02mrzfd5wdabsyja",
+                      "variant_id": "cmoe5pte102puzfd5qjlhjn1b",
+                      "work_state_id": "cmoe5ptg502pvzfd5gmpiycg6",
+                      "rating_geometry": "COMPLETE",
+                      "rating_surface": "MUCH",
+                      "rating_coloring": "SOME"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -0.013,
+            -0.0478,
+            9.3989,
+            3.8057,
+            0.0,
+            0.0,
+            0.0,
+            3.8057,
+            0.0,
+            0.0,
+            0.0,
+            0.388
+          ]
+        },
+        "geometricError": 0.408,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../sima-geisipodes/sima-geisipodes_lod2.glb",
+          "boundingVolume": {
+            "box": [
+              -0.013,
+              -0.0478,
+              9.3989,
+              3.7967,
+              0.0,
+              0.0,
+              0.0,
+              3.7967,
+              0.0,
+              0.0,
+              0.0,
+              0.387
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "sima-geisipodes",
+              "title": "7R Sima Geisipodes",
+              "kind": "COMPONENT",
+              "resource_id": "cmoe5550r02lwzfd5y330f59d",
+              "lod": 2,
+              "triangle_count": 5125,
+              "hausdorff_to_lod0": 0.4083,
+              "node_id": "cmoe5b00702mxzfd5n8vi28ob",
+              "variant_id": "cmoe5udz502qzzfd55gtckbd8",
+              "work_state_id": "cmoe5ue0r02r0zfd5ztuo3mzx",
+              "rating_geometry": "COMPLETE",
+              "rating_surface": "SOME",
+              "rating_coloring": "MUCH"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.013,
+                -0.0478,
+                9.3989,
+                3.8057,
+                0.0,
+                0.0,
+                0.0,
+                3.8057,
+                0.0,
+                0.0,
+                0.0,
+                0.388
+              ]
+            },
+            "geometricError": 0.024,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../sima-geisipodes/sima-geisipodes_lod1.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.013,
+                  -0.0478,
+                  9.3999,
+                  3.8047,
+                  0.0,
+                  0.0,
+                  0.0,
+                  3.8047,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.3761
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "sima-geisipodes",
+                  "title": "7R Sima Geisipodes",
+                  "kind": "COMPONENT",
+                  "resource_id": "cmoe5550r02lwzfd5y330f59d",
+                  "lod": 1,
+                  "triangle_count": 28081,
+                  "hausdorff_to_lod0": 0.024,
+                  "node_id": "cmoe5b00702mxzfd5n8vi28ob",
+                  "variant_id": "cmoe5udz502qzzfd55gtckbd8",
+                  "work_state_id": "cmoe5ue0r02r0zfd5ztuo3mzx",
+                  "rating_geometry": "COMPLETE",
+                  "rating_surface": "SOME",
+                  "rating_coloring": "MUCH"
+                }
+              }
+            },
+            "children": [
+              {
+                "boundingVolume": {
+                  "box": [
+                    -0.013,
+                    -0.0478,
+                    9.3989,
+                    3.8057,
+                    0.0,
+                    0.0,
+                    0.0,
+                    3.8057,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.388
+                  ]
+                },
+                "geometricError": 0.0,
+                "refine": "REPLACE",
+                "content": {
+                  "uri": "../sima-geisipodes/sima-geisipodes_lod0.glb",
+                  "boundingVolume": {
+                    "box": [
+                      -0.013,
+                      -0.0478,
+                      9.3974,
+                      3.7981,
+                      0.0,
+                      0.0,
+                      0.0,
+                      3.7981,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.3737
+                    ]
+                  },
+                  "metadata": {
+                    "class": "model_lod",
+                    "properties": {
+                      "part_id": "sima-geisipodes",
+                      "title": "7R Sima Geisipodes",
+                      "kind": "COMPONENT",
+                      "resource_id": "cmoe5550r02lwzfd5y330f59d",
+                      "lod": 0,
+                      "triangle_count": 112760,
+                      "hausdorff_to_lod0": 0.0,
+                      "node_id": "cmoe5b00702mxzfd5n8vi28ob",
+                      "variant_id": "cmoe5udz502qzzfd55gtckbd8",
+                      "work_state_id": "cmoe5ue0r02r0zfd5ztuo3mzx",
+                      "rating_geometry": "COMPLETE",
+                      "rating_surface": "SOME",
+                      "rating_coloring": "MUCH"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -0.013,
+            -0.0478,
+            11.4553,
+            3.382,
+            0.0,
+            0.0,
+            0.0,
+            3.382,
+            0.0,
+            0.0,
+            0.0,
+            2.5419
+          ]
+        },
+        "geometricError": 0.022,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../roof/roof_lod2.glb",
+          "boundingVolume": {
+            "box": [
+              -0.013,
+              -0.0478,
+              11.4553,
+              3.381,
+              0.0,
+              0.0,
+              0.0,
+              3.381,
+              0.0,
+              0.0,
+              0.0,
+              2.5409
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "roof",
+              "title": "7R Roof",
+              "kind": "COMPONENT",
+              "resource_id": "cmoe5yda402rqzfd52dhslqcb",
+              "lod": 2,
+              "triangle_count": 960,
+              "hausdorff_to_lod0": 0.0216,
+              "node_id": "cmoe5bdlx02n0zfd5fo23tu6p",
+              "variant_id": "cmoe5xqtp02rlzfd57cgvopz0",
+              "work_state_id": "cmoe5xqug02rmzfd5o562j7zh",
+              "rating_geometry": "MUCH",
+              "rating_surface": "SOME",
+              "rating_coloring": "SOME"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.013,
+                -0.0478,
+                11.4553,
+                3.382,
+                0.0,
+                0.0,
+                0.0,
+                3.382,
+                0.0,
+                0.0,
+                0.0,
+                2.5419
+              ]
+            },
+            "geometricError": 0.021,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../roof/roof_lod1.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.013,
+                  -0.0478,
+                  11.4553,
+                  3.381,
+                  0.0,
+                  0.0,
+                  0.0,
+                  3.381,
+                  0.0,
+                  0.0,
+                  0.0,
+                  2.5409
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "roof",
+                  "title": "7R Roof",
+                  "kind": "COMPONENT",
+                  "resource_id": "cmoe5yda402rqzfd52dhslqcb",
+                  "lod": 1,
+                  "triangle_count": 960,
+                  "hausdorff_to_lod0": 0.0213,
+                  "node_id": "cmoe5bdlx02n0zfd5fo23tu6p",
+                  "variant_id": "cmoe5xqtp02rlzfd57cgvopz0",
+                  "work_state_id": "cmoe5xqug02rmzfd5o562j7zh",
+                  "rating_geometry": "MUCH",
+                  "rating_surface": "SOME",
+                  "rating_coloring": "SOME"
+                }
+              }
+            },
+            "children": [
+              {
+                "boundingVolume": {
+                  "box": [
+                    -0.013,
+                    -0.0478,
+                    11.4553,
+                    3.382,
+                    0.0,
+                    0.0,
+                    0.0,
+                    3.382,
+                    0.0,
+                    0.0,
+                    0.0,
+                    2.5419
+                  ]
+                },
+                "geometricError": 0.0,
+                "refine": "REPLACE",
+                "content": {
+                  "uri": "../roof/roof_lod0.glb",
+                  "boundingVolume": {
+                    "box": [
+                      -0.013,
+                      -0.0478,
+                      11.4553,
+                      3.381,
+                      0.0,
+                      0.0,
+                      0.0,
+                      3.381,
+                      0.0,
+                      0.0,
+                      0.0,
+                      2.5409
+                    ]
+                  },
+                  "metadata": {
+                    "class": "model_lod",
+                    "properties": {
+                      "part_id": "roof",
+                      "title": "7R Roof",
+                      "kind": "COMPONENT",
+                      "resource_id": "cmoe5yda402rqzfd52dhslqcb",
+                      "lod": 0,
+                      "triangle_count": 960,
+                      "hausdorff_to_lod0": 0.0,
+                      "node_id": "cmoe5bdlx02n0zfd5fo23tu6p",
+                      "variant_id": "cmoe5xqtp02rlzfd57cgvopz0",
+                      "work_state_id": "cmoe5xqug02rmzfd5o562j7zh",
+                      "rating_geometry": "MUCH",
+                      "rating_surface": "SOME",
+                      "rating_coloring": "SOME"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -0.013,
+            -0.0478,
+            14.5364,
+            0.4735,
+            0.0,
+            0.0,
+            0.0,
+            0.4735,
+            0.0,
+            0.0,
+            0.0,
+            0.5722
+          ]
+        },
+        "geometricError": 0.019,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../crown/crown_lod2.glb",
+          "boundingVolume": {
+            "box": [
+              -0.013,
+              -0.0478,
+              14.5364,
+              0.4725,
+              0.0,
+              0.0,
+              0.0,
+              0.4725,
+              0.0,
+              0.0,
+              0.0,
+              0.5712
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "crown",
+              "title": "7R Crown",
+              "kind": "COMPONENT",
+              "resource_id": "cmoe4twlt02kszfd5n287czlc",
+              "lod": 2,
+              "triangle_count": 1000,
+              "hausdorff_to_lod0": 0.0194,
+              "node_id": "cmoe5bmrq02n3zfd5xvrbojqr",
+              "variant_id": "cmoe60d9002s3zfd5clirqy4q",
+              "work_state_id": "cmoe60dcx02s4zfd5bruaqyan",
+              "rating_geometry": "SOME",
+              "rating_surface": "MUCH",
+              "rating_coloring": "SOME"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.013,
+                -0.0478,
+                14.5364,
+                0.4735,
+                0.0,
+                0.0,
+                0.0,
+                0.4735,
+                0.0,
+                0.0,
+                0.0,
+                0.5722
+              ]
+            },
+            "geometricError": 0.019,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../crown/crown_lod1.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.013,
+                  -0.0478,
+                  14.5364,
+                  0.4725,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.4725,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.5712
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "crown",
+                  "title": "7R Crown",
+                  "kind": "COMPONENT",
+                  "resource_id": "cmoe4twlt02kszfd5n287czlc",
+                  "lod": 1,
+                  "triangle_count": 1000,
+                  "hausdorff_to_lod0": 0.0187,
+                  "node_id": "cmoe5bmrq02n3zfd5xvrbojqr",
+                  "variant_id": "cmoe60d9002s3zfd5clirqy4q",
+                  "work_state_id": "cmoe60dcx02s4zfd5bruaqyan",
+                  "rating_geometry": "SOME",
+                  "rating_surface": "MUCH",
+                  "rating_coloring": "SOME"
+                }
+              }
+            },
+            "children": [
+              {
+                "boundingVolume": {
+                  "box": [
+                    -0.013,
+                    -0.0478,
+                    14.5364,
+                    0.4735,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.4735,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.5722
+                  ]
+                },
+                "geometricError": 0.0,
+                "refine": "REPLACE",
+                "content": {
+                  "uri": "../crown/crown_lod0.glb",
+                  "boundingVolume": {
+                    "box": [
+                      -0.013,
+                      -0.0478,
+                      14.5364,
+                      0.4725,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.4725,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.5712
+                    ]
+                  },
+                  "metadata": {
+                    "class": "model_lod",
+                    "properties": {
+                      "part_id": "crown",
+                      "title": "7R Crown",
+                      "kind": "COMPONENT",
+                      "resource_id": "cmoe4twlt02kszfd5n287czlc",
+                      "lod": 0,
+                      "triangle_count": 1030,
+                      "hausdorff_to_lod0": 0.0,
+                      "node_id": "cmoe5bmrq02n3zfd5xvrbojqr",
+                      "variant_id": "cmoe60d9002s3zfd5clirqy4q",
+                      "work_state_id": "cmoe60dcx02s4zfd5bruaqyan",
+                      "rating_geometry": "SOME",
+                      "rating_surface": "MUCH",
+                      "rating_coloring": "SOME"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -0.013,
+            -0.0478,
+            9.2273,
+            3.5926,
+            0.0,
+            0.0,
+            0.0,
+            3.5926,
+            0.0,
+            0.0,
+            0.0,
+            0.2403
+          ]
+        },
+        "geometricError": 0.047,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../friez/friez_lod2.glb",
+          "boundingVolume": {
+            "box": [
+              -0.013,
+              -0.0478,
+              9.2248,
+              3.5904,
+              0.0,
+              0.0,
+              0.0,
+              3.5903,
+              0.0,
+              0.0,
+              0.0,
+              0.2364
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "friez",
+              "title": "7R Friez",
+              "kind": "COMPONENT",
+              "resource_id": "cmoe4twnm02ktzfd5sl5d9x4q",
+              "lod": 2,
+              "triangle_count": 17243,
+              "hausdorff_to_lod0": 0.0469,
+              "node_id": "cmoe5adhi02muzfd5udqxarsq",
+              "variant_id": "cmoe5rzvd02qfzfd5vy181sfi",
+              "work_state_id": "cmoe5rzzq02qgzfd5u6nlehum",
+              "rating_geometry": "COMPLETE",
+              "rating_surface": "SOME",
+              "rating_coloring": "SOME"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.013,
+                -0.0478,
+                9.2273,
+                3.5926,
+                0.0,
+                0.0,
+                0.0,
+                3.5926,
+                0.0,
+                0.0,
+                0.0,
+                0.2403
+              ]
+            },
+            "geometricError": 0.025,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../friez/friez_lod1.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.013,
+                  -0.0478,
+                  9.2273,
+                  3.5916,
+                  0.0,
+                  0.0,
+                  0.0,
+                  3.5916,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.2393
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "friez",
+                  "title": "7R Friez",
+                  "kind": "COMPONENT",
+                  "resource_id": "cmoe4twnm02ktzfd5sl5d9x4q",
+                  "lod": 1,
+                  "triangle_count": 86218,
+                  "hausdorff_to_lod0": 0.0249,
+                  "node_id": "cmoe5adhi02muzfd5udqxarsq",
+                  "variant_id": "cmoe5rzvd02qfzfd5vy181sfi",
+                  "work_state_id": "cmoe5rzzq02qgzfd5u6nlehum",
+                  "rating_geometry": "COMPLETE",
+                  "rating_surface": "SOME",
+                  "rating_coloring": "SOME"
+                }
+              }
+            },
+            "children": [
+              {
+                "boundingVolume": {
+                  "box": [
+                    -0.013,
+                    -0.0478,
+                    9.2273,
+                    3.5926,
+                    0.0,
+                    0.0,
+                    0.0,
+                    3.5926,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.2403
+                  ]
+                },
+                "geometricError": 0.0,
+                "refine": "REPLACE",
+                "content": {
+                  "uri": "../friez/friez_lod0.glb",
+                  "boundingVolume": {
+                    "box": [
+                      -0.013,
+                      -0.0478,
+                      9.2277,
+                      3.5916,
+                      0.0,
+                      0.0,
+                      0.0,
+                      3.5916,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.2389
+                    ]
+                  },
+                  "metadata": {
+                    "class": "model_lod",
+                    "properties": {
+                      "part_id": "friez",
+                      "title": "7R Friez",
+                      "kind": "COMPONENT",
+                      "resource_id": "cmoe4twnm02ktzfd5sl5d9x4q",
+                      "lod": 0,
+                      "triangle_count": 344646,
+                      "hausdorff_to_lod0": 0.0,
+                      "node_id": "cmoe5adhi02muzfd5udqxarsq",
+                      "variant_id": "cmoe5rzvd02qfzfd5vy181sfi",
+                      "work_state_id": "cmoe5rzzq02qgzfd5u6nlehum",
+                      "rating_geometry": "COMPLETE",
+                      "rating_surface": "SOME",
+                      "rating_coloring": "SOME"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -0.013,
+            -0.0478,
+            9.199,
+            3.7765,
+            0.0,
+            0.0,
+            0.0,
+            3.7765,
+            0.0,
+            0.0,
+            0.0,
+            0.5962
+          ]
+        },
+        "geometricError": 0.031,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../cornice/cornice_lod2.glb",
+          "boundingVolume": {
+            "box": [
+              -0.013,
+              -0.0478,
+              9.199,
+              3.7755,
+              0.0,
+              0.0,
+              0.0,
+              3.7755,
+              0.0,
+              0.0,
+              0.0,
+              0.5952
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "cornice",
+              "title": "7R Cornice",
+              "kind": "COMPONENT",
+              "resource_id": "cmoe4twju02krzfd5ag3p55wr",
+              "lod": 2,
+              "triangle_count": 768,
+              "hausdorff_to_lod0": 0.0241,
+              "node_id": "cmoe61xtv02sczfd5rv54izwb",
+              "variant_id": "cmoe62kg702sezfd5lnux3nvu",
+              "work_state_id": "cmoe62kh302sfzfd5trb4o7qe",
+              "rating_geometry": "COMPLETE",
+              "rating_surface": "SOME",
+              "rating_coloring": "SOME"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.013,
+                -0.0478,
+                9.199,
+                3.7765,
+                0.0,
+                0.0,
+                0.0,
+                3.7765,
+                0.0,
+                0.0,
+                0.0,
+                0.5962
+              ]
+            },
+            "geometricError": 0.031,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../cornice/cornice_lod1.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.013,
+                  -0.0478,
+                  9.199,
+                  3.7755,
+                  0.0,
+                  0.0,
+                  0.0,
+                  3.7755,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.5952
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "cornice",
+                  "title": "7R Cornice",
+                  "kind": "COMPONENT",
+                  "resource_id": "cmoe4twju02krzfd5ag3p55wr",
+                  "lod": 1,
+                  "triangle_count": 768,
+                  "hausdorff_to_lod0": 0.0313,
+                  "node_id": "cmoe61xtv02sczfd5rv54izwb",
+                  "variant_id": "cmoe62kg702sezfd5lnux3nvu",
+                  "work_state_id": "cmoe62kh302sfzfd5trb4o7qe",
+                  "rating_geometry": "COMPLETE",
+                  "rating_surface": "SOME",
+                  "rating_coloring": "SOME"
+                }
+              }
+            },
+            "children": [
+              {
+                "boundingVolume": {
+                  "box": [
+                    -0.013,
+                    -0.0478,
+                    9.199,
+                    3.7765,
+                    0.0,
+                    0.0,
+                    0.0,
+                    3.7765,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.5962
+                  ]
+                },
+                "geometricError": 0.0,
+                "refine": "REPLACE",
+                "content": {
+                  "uri": "../cornice/cornice_lod0.glb",
+                  "boundingVolume": {
+                    "box": [
+                      -0.013,
+                      -0.0478,
+                      9.199,
+                      3.7755,
+                      0.0,
+                      0.0,
+                      0.0,
+                      3.7755,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.5952
+                    ]
+                  },
+                  "metadata": {
+                    "class": "model_lod",
+                    "properties": {
+                      "part_id": "cornice",
+                      "title": "7R Cornice",
+                      "kind": "COMPONENT",
+                      "resource_id": "cmoe4twju02krzfd5ag3p55wr",
+                      "lod": 0,
+                      "triangle_count": 768,
+                      "hausdorff_to_lod0": 0.0,
+                      "node_id": "cmoe61xtv02sczfd5rv54izwb",
+                      "variant_id": "cmoe62kg702sezfd5lnux3nvu",
+                      "work_state_id": "cmoe62kh302sfzfd5trb4o7qe",
+                      "rating_geometry": "COMPLETE",
+                      "rating_surface": "SOME",
+                      "rating_coloring": "SOME"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -0.013,
+            -0.0478,
+            3.5255,
+            4.4623,
+            0.0,
+            0.0,
+            0.0,
+            4.4622,
+            0.0,
+            0.0,
+            0.0,
+            0.5828
+          ]
+        },
+        "geometricError": 0.024,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../stairs/stairs_lod2.glb",
+          "boundingVolume": {
+            "box": [
+              -0.013,
+              -0.0478,
+              3.5255,
+              4.4613,
+              0.0,
+              0.0,
+              0.0,
+              4.4612,
+              0.0,
+              0.0,
+              0.0,
+              0.5818
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "stairs",
+              "title": "7R Stairs",
+              "kind": "COMPONENT",
+              "resource_id": "cmoe5f1oz02nqzfd5hp7e04n3",
+              "lod": 2,
+              "triangle_count": 182,
+              "hausdorff_to_lod0": 0.0229,
+              "node_id": "cmoe588sw02mczfd5ojqgaqd3",
+              "variant_id": "cmoe5ecvk02nlzfd5bd2ukr1o",
+              "work_state_id": "cmoe5ecx902nmzfd5mhmxw5n1",
+              "rating_geometry": "MUCH",
+              "rating_surface": "COMPLETE",
+              "rating_coloring": "MUCH"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.013,
+                -0.0478,
+                3.5255,
+                4.4623,
+                0.0,
+                0.0,
+                0.0,
+                4.4622,
+                0.0,
+                0.0,
+                0.0,
+                0.5828
+              ]
+            },
+            "geometricError": 0.024,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../stairs/stairs_lod1.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.013,
+                  -0.0478,
+                  3.5255,
+                  4.4613,
+                  0.0,
+                  0.0,
+                  0.0,
+                  4.4612,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.5818
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "stairs",
+                  "title": "7R Stairs",
+                  "kind": "COMPONENT",
+                  "resource_id": "cmoe5f1oz02nqzfd5hp7e04n3",
+                  "lod": 1,
+                  "triangle_count": 182,
+                  "hausdorff_to_lod0": 0.0236,
+                  "node_id": "cmoe588sw02mczfd5ojqgaqd3",
+                  "variant_id": "cmoe5ecvk02nlzfd5bd2ukr1o",
+                  "work_state_id": "cmoe5ecx902nmzfd5mhmxw5n1",
+                  "rating_geometry": "MUCH",
+                  "rating_surface": "COMPLETE",
+                  "rating_coloring": "MUCH"
+                }
+              }
+            },
+            "children": [
+              {
+                "boundingVolume": {
+                  "box": [
+                    -0.013,
+                    -0.0478,
+                    3.5255,
+                    4.4623,
+                    0.0,
+                    0.0,
+                    0.0,
+                    4.4622,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.5828
+                  ]
+                },
+                "geometricError": 0.0,
+                "refine": "REPLACE",
+                "content": {
+                  "uri": "../stairs/stairs_lod0.glb",
+                  "boundingVolume": {
+                    "box": [
+                      -0.013,
+                      -0.0478,
+                      3.5255,
+                      4.4613,
+                      0.0,
+                      0.0,
+                      0.0,
+                      4.4612,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.5818
+                    ]
+                  },
+                  "metadata": {
+                    "class": "model_lod",
+                    "properties": {
+                      "part_id": "stairs",
+                      "title": "7R Stairs",
+                      "kind": "COMPONENT",
+                      "resource_id": "cmoe5f1oz02nqzfd5hp7e04n3",
+                      "lod": 0,
+                      "triangle_count": 182,
+                      "hausdorff_to_lod0": 0.0,
+                      "node_id": "cmoe588sw02mczfd5ojqgaqd3",
+                      "variant_id": "cmoe5ecvk02nlzfd5bd2ukr1o",
+                      "work_state_id": "cmoe5ecx902nmzfd5mhmxw5n1",
+                      "rating_geometry": "MUCH",
+                      "rating_surface": "COMPLETE",
+                      "rating_coloring": "MUCH"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -0.013,
+            -0.0478,
+            4.3719,
+            2.5271,
+            0.0,
+            0.0,
+            0.0,
+            2.5271,
+            0.0,
+            0.0,
+            0.0,
+            0.3134
+          ]
+        },
+        "geometricError": 0.035,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../bank/bank_lod2.glb",
+          "boundingVolume": {
+            "box": [
+              -0.013,
+              -0.0478,
+              4.3719,
+              2.5237,
+              0.0,
+              0.0,
+              0.0,
+              2.5236,
+              0.0,
+              0.0,
+              0.0,
+              0.3124
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "bank",
+              "title": "7R Bank",
+              "kind": "COMPONENT",
+              "resource_id": "cmoe4tw6w02klzfd5ze8ddiy7",
+              "lod": 2,
+              "triangle_count": 1000,
+              "hausdorff_to_lod0": 0.0352,
+              "node_id": "cmoe58la902mfzfd5jg2i2d19",
+              "variant_id": "cmoe5had002oazfd5syx89ro3",
+              "work_state_id": "cmoe5hae902obzfd5xhbdcm7m",
+              "rating_geometry": "SOME",
+              "rating_surface": "MUCH",
+              "rating_coloring": "SOME"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.013,
+                -0.0478,
+                4.3719,
+                2.5271,
+                0.0,
+                0.0,
+                0.0,
+                2.5271,
+                0.0,
+                0.0,
+                0.0,
+                0.3134
+              ]
+            },
+            "geometricError": 0.032,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../bank/bank_lod1.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.013,
+                  -0.0478,
+                  4.3767,
+                  2.5261,
+                  0.0,
+                  0.0,
+                  0.0,
+                  2.5261,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.3076
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "bank",
+                  "title": "7R Bank",
+                  "kind": "COMPONENT",
+                  "resource_id": "cmoe4tw6w02klzfd5ze8ddiy7",
+                  "lod": 1,
+                  "triangle_count": 1453,
+                  "hausdorff_to_lod0": 0.0318,
+                  "node_id": "cmoe58la902mfzfd5jg2i2d19",
+                  "variant_id": "cmoe5had002oazfd5syx89ro3",
+                  "work_state_id": "cmoe5hae902obzfd5xhbdcm7m",
+                  "rating_geometry": "SOME",
+                  "rating_surface": "MUCH",
+                  "rating_coloring": "SOME"
+                }
+              }
+            },
+            "children": [
+              {
+                "boundingVolume": {
+                  "box": [
+                    -0.013,
+                    -0.0478,
+                    4.3719,
+                    2.5271,
+                    0.0,
+                    0.0,
+                    0.0,
+                    2.5271,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.3134
+                  ]
+                },
+                "geometricError": 0.0,
+                "refine": "REPLACE",
+                "content": {
+                  "uri": "../bank/bank_lod0.glb",
+                  "boundingVolume": {
+                    "box": [
+                      -0.013,
+                      -0.0478,
+                      4.3767,
+                      2.5261,
+                      0.0,
+                      0.0,
+                      0.0,
+                      2.5261,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.3076
+                    ]
+                  },
+                  "metadata": {
+                    "class": "model_lod",
+                    "properties": {
+                      "part_id": "bank",
+                      "title": "7R Bank",
+                      "kind": "COMPONENT",
+                      "resource_id": "cmoe4tw6w02klzfd5ze8ddiy7",
+                      "lod": 0,
+                      "triangle_count": 5813,
+                      "hausdorff_to_lod0": 0.0,
+                      "node_id": "cmoe58la902mfzfd5jg2i2d19",
+                      "variant_id": "cmoe5had002oazfd5syx89ro3",
+                      "work_state_id": "cmoe5hae902obzfd5xhbdcm7m",
+                      "rating_geometry": "SOME",
+                      "rating_surface": "MUCH",
+                      "rating_coloring": "SOME"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -0.0125,
+            -0.0478,
+            6.5109,
+            2.0272,
+            0.0,
+            0.0,
+            0.0,
+            2.0268,
+            0.0,
+            0.0,
+            0.0,
+            2.4048
+          ]
+        },
+        "geometricError": 0.023,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../cella/cella_lod2.glb",
+          "boundingVolume": {
+            "box": [
+              -0.0125,
+              -0.0478,
+              6.5109,
+              2.0262,
+              0.0,
+              0.0,
+              0.0,
+              2.0258,
+              0.0,
+              0.0,
+              0.0,
+              2.4038
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "cella",
+              "title": "7R  Cella",
+              "kind": "COMPONENT",
+              "resource_id": "cmoe4twgd02kpzfd5jton92pj",
+              "lod": 2,
+              "triangle_count": 916,
+              "hausdorff_to_lod0": 0.0214,
+              "node_id": "cmoe58tvi02mizfd5a124n39l",
+              "variant_id": "cmoe5k0c902otzfd5boj9otwj",
+              "work_state_id": "cmoe5k0da02ouzfd55j7hdz2e",
+              "rating_geometry": "MUCH",
+              "rating_surface": "COMPLETE",
+              "rating_coloring": "SOME"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.0125,
+                -0.0478,
+                6.5109,
+                2.0272,
+                0.0,
+                0.0,
+                0.0,
+                2.0268,
+                0.0,
+                0.0,
+                0.0,
+                2.4048
+              ]
+            },
+            "geometricError": 0.023,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../cella/cella_lod1.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.0125,
+                  -0.0478,
+                  6.5109,
+                  2.0262,
+                  0.0,
+                  0.0,
+                  0.0,
+                  2.0258,
+                  0.0,
+                  0.0,
+                  0.0,
+                  2.4038
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "cella",
+                  "title": "7R  Cella",
+                  "kind": "COMPONENT",
+                  "resource_id": "cmoe4twgd02kpzfd5jton92pj",
+                  "lod": 1,
+                  "triangle_count": 916,
+                  "hausdorff_to_lod0": 0.0227,
+                  "node_id": "cmoe58tvi02mizfd5a124n39l",
+                  "variant_id": "cmoe5k0c902otzfd5boj9otwj",
+                  "work_state_id": "cmoe5k0da02ouzfd55j7hdz2e",
+                  "rating_geometry": "MUCH",
+                  "rating_surface": "COMPLETE",
+                  "rating_coloring": "SOME"
+                }
+              }
+            },
+            "children": [
+              {
+                "boundingVolume": {
+                  "box": [
+                    -0.0125,
+                    -0.0478,
+                    6.5109,
+                    2.0272,
+                    0.0,
+                    0.0,
+                    0.0,
+                    2.0268,
+                    0.0,
+                    0.0,
+                    0.0,
+                    2.4048
+                  ]
+                },
+                "geometricError": 0.0,
+                "refine": "REPLACE",
+                "content": {
+                  "uri": "../cella/cella_lod0.glb",
+                  "boundingVolume": {
+                    "box": [
+                      -0.0125,
+                      -0.0478,
+                      6.5109,
+                      2.0262,
+                      0.0,
+                      0.0,
+                      0.0,
+                      2.0258,
+                      0.0,
+                      0.0,
+                      0.0,
+                      2.4038
+                    ]
+                  },
+                  "metadata": {
+                    "class": "model_lod",
+                    "properties": {
+                      "part_id": "cella",
+                      "title": "7R  Cella",
+                      "kind": "COMPONENT",
+                      "resource_id": "cmoe4twgd02kpzfd5jton92pj",
+                      "lod": 0,
+                      "triangle_count": 916,
+                      "hausdorff_to_lod0": 0.0,
+                      "node_id": "cmoe58tvi02mizfd5a124n39l",
+                      "variant_id": "cmoe5k0c902otzfd5boj9otwj",
+                      "work_state_id": "cmoe5k0da02ouzfd55j7hdz2e",
+                      "rating_geometry": "MUCH",
+                      "rating_surface": "COMPLETE",
+                      "rating_coloring": "SOME"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -0.095,
+            -0.0004,
+            1.9382,
+            4.43,
+            0.0,
+            0.0,
+            0.0,
+            4.3153,
+            0.0,
+            0.0,
+            0.0,
+            0.9551
+          ]
+        },
+        "geometricError": 0.021,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../gravechamber/gravechamber_lod2.glb",
+          "boundingVolume": {
+            "box": [
+              -0.095,
+              -0.0004,
+              1.9382,
+              4.429,
+              0.0,
+              0.0,
+              0.0,
+              4.3143,
+              0.0,
+              0.0,
+              0.0,
+              0.9541
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "gravechamber",
+              "title": "Gravechamber",
+              "kind": "COMPONENT",
+              "resource_id": "cmq0sstxm00p801t8bgghzb20",
+              "lod": 2,
+              "triangle_count": 742,
+              "hausdorff_to_lod0": 0.0214,
+              "node_id": "cmpqsz94j00fq01t86jovogi5",
+              "variant_id": "cmpqt04sf00ft01t8ok4uychw",
+              "work_state_id": "cmpqt04t600fu01t8quyug61r",
+              "rating_geometry": "SOME",
+              "rating_surface": "LITTLE",
+              "rating_coloring": "HYPOTHETICAL"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.095,
+                -0.0004,
+                1.9382,
+                4.43,
+                0.0,
+                0.0,
+                0.0,
+                4.3153,
+                0.0,
+                0.0,
+                0.0,
+                0.9551
+              ]
+            },
+            "geometricError": 0.021,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../gravechamber/gravechamber_lod1.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.095,
+                  -0.0004,
+                  1.9382,
+                  4.429,
+                  0.0,
+                  0.0,
+                  0.0,
+                  4.3143,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.9541
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "gravechamber",
+                  "title": "Gravechamber",
+                  "kind": "COMPONENT",
+                  "resource_id": "cmq0sstxm00p801t8bgghzb20",
+                  "lod": 1,
+                  "triangle_count": 742,
+                  "hausdorff_to_lod0": 0.0211,
+                  "node_id": "cmpqsz94j00fq01t86jovogi5",
+                  "variant_id": "cmpqt04sf00ft01t8ok4uychw",
+                  "work_state_id": "cmpqt04t600fu01t8quyug61r",
+                  "rating_geometry": "SOME",
+                  "rating_surface": "LITTLE",
+                  "rating_coloring": "HYPOTHETICAL"
+                }
+              }
+            },
+            "children": [
+              {
+                "boundingVolume": {
+                  "box": [
+                    -0.095,
+                    -0.0004,
+                    1.9382,
+                    4.43,
+                    0.0,
+                    0.0,
+                    0.0,
+                    4.3153,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.9551
+                  ]
+                },
+                "geometricError": 0.0,
+                "refine": "REPLACE",
+                "content": {
+                  "uri": "../gravechamber/gravechamber_lod0.glb",
+                  "boundingVolume": {
+                    "box": [
+                      -0.095,
+                      -0.0004,
+                      1.9382,
+                      4.429,
+                      0.0,
+                      0.0,
+                      0.0,
+                      4.3143,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.9541
+                    ]
+                  },
+                  "metadata": {
+                    "class": "model_lod",
+                    "properties": {
+                      "part_id": "gravechamber",
+                      "title": "Gravechamber",
+                      "kind": "COMPONENT",
+                      "resource_id": "cmq0sstxm00p801t8bgghzb20",
+                      "lod": 0,
+                      "triangle_count": 742,
+                      "hausdorff_to_lod0": 0.0,
+                      "node_id": "cmpqsz94j00fq01t86jovogi5",
+                      "variant_id": "cmpqt04sf00ft01t8ok4uychw",
+                      "work_state_id": "cmpqt04t600fu01t8quyug61r",
+                      "rating_geometry": "SOME",
+                      "rating_surface": "LITTLE",
+                      "rating_coloring": "HYPOTHETICAL"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -0.013,
+            -0.0478,
+            8.8556,
+            3.382,
+            0.0,
+            0.0,
+            0.0,
+            3.382,
+            0.0,
+            0.0,
+            0.0,
+            0.0602
+          ]
+        },
+        "geometricError": 0.077,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../casettes/casettes_lod2.glb",
+          "boundingVolume": {
+            "box": [
+              -0.013,
+              -0.0478,
+              8.8556,
+              3.381,
+              0.0,
+              0.0,
+              0.0,
+              3.381,
+              0.0,
+              0.0,
+              0.0,
+              0.0592
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "casettes",
+              "title": "7R Casettes",
+              "kind": "COMPONENT",
+              "resource_id": "cmoe4tweb02kozfd5cnnips3a",
+              "lod": 2,
+              "triangle_count": 1000,
+              "hausdorff_to_lod0": 0.077,
+              "node_id": "cmoe59og702mozfd5539smdsy",
+              "variant_id": "cmoe5n4ye02pdzfd5zn9kr614",
+              "work_state_id": "cmoe5n4z602pezfd5w0e26o3e",
+              "rating_geometry": "MUCH",
+              "rating_surface": "SOME",
+              "rating_coloring": "MUCH"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.013,
+                -0.0478,
+                8.8556,
+                3.382,
+                0.0,
+                0.0,
+                0.0,
+                3.382,
+                0.0,
+                0.0,
+                0.0,
+                0.0602
+              ]
+            },
+            "geometricError": 0.026,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../casettes/casettes_lod1.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.013,
+                  -0.0478,
+                  8.8556,
+                  3.381,
+                  0.0,
+                  0.0,
+                  0.0,
+                  3.381,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0592
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "casettes",
+                  "title": "7R Casettes",
+                  "kind": "COMPONENT",
+                  "resource_id": "cmoe4tweb02kozfd5cnnips3a",
+                  "lod": 1,
+                  "triangle_count": 2500,
+                  "hausdorff_to_lod0": 0.0261,
+                  "node_id": "cmoe59og702mozfd5539smdsy",
+                  "variant_id": "cmoe5n4ye02pdzfd5zn9kr614",
+                  "work_state_id": "cmoe5n4z602pezfd5w0e26o3e",
+                  "rating_geometry": "MUCH",
+                  "rating_surface": "SOME",
+                  "rating_coloring": "MUCH"
+                }
+              }
+            },
+            "children": [
+              {
+                "boundingVolume": {
+                  "box": [
+                    -0.013,
+                    -0.0478,
+                    8.8556,
+                    3.382,
+                    0.0,
+                    0.0,
+                    0.0,
+                    3.382,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0602
+                  ]
+                },
+                "geometricError": 0.0,
+                "refine": "REPLACE",
+                "content": {
+                  "uri": "../casettes/casettes_lod0.glb",
+                  "boundingVolume": {
+                    "box": [
+                      -0.013,
+                      -0.0478,
+                      8.8556,
+                      3.381,
+                      0.0,
+                      0.0,
+                      0.0,
+                      3.381,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0592
+                    ]
+                  },
+                  "metadata": {
+                    "class": "model_lod",
+                    "properties": {
+                      "part_id": "casettes",
+                      "title": "7R Casettes",
+                      "kind": "COMPONENT",
+                      "resource_id": "cmoe4tweb02kozfd5cnnips3a",
+                      "lod": 0,
+                      "triangle_count": 10000,
+                      "hausdorff_to_lod0": 0.0,
+                      "node_id": "cmoe59og702mozfd5539smdsy",
+                      "variant_id": "cmoe5n4ye02pdzfd5zn9kr614",
+                      "work_state_id": "cmoe5n4z602pezfd5w0e26o3e",
+                      "rating_geometry": "MUCH",
+                      "rating_surface": "SOME",
+                      "rating_coloring": "MUCH"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -0.0423,
+            0.0009,
+            1.6481,
+            5.7386,
+            0.0,
+            0.0,
+            0.0,
+            5.739,
+            0.0,
+            0.0,
+            0.0,
+            1.7211
+          ]
+        },
+        "geometricError": 0.028,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "../octagon-base/octagon-base_lod2.glb",
+          "boundingVolume": {
+            "box": [
+              -0.0423,
+              0.0009,
+              1.6481,
+              5.7376,
+              0.0,
+              0.0,
+              0.0,
+              5.738,
+              0.0,
+              0.0,
+              0.0,
+              1.7201
+            ]
+          },
+          "metadata": {
+            "class": "model_lod",
+            "properties": {
+              "part_id": "octagon-base",
+              "title": "Octagon Base",
+              "kind": "COMPONENT",
+              "resource_id": "cmq6hy914007u01ub7j5b9wn0",
+              "lod": 2,
+              "triangle_count": 977,
+              "hausdorff_to_lod0": 0.0276,
+              "node_id": "cmq2am0o600wt01t87y1g3vpk",
+              "variant_id": "cmq2an6zp00wx01t8wl9n4s8o",
+              "work_state_id": "cmq2an70q00wy01t85qdksg6a",
+              "rating_geometry": "MUCH",
+              "rating_surface": "MUCH",
+              "rating_coloring": "SOME"
+            }
+          }
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "box": [
+                -0.0423,
+                0.0009,
+                1.6481,
+                5.7386,
+                0.0,
+                0.0,
+                0.0,
+                5.739,
+                0.0,
+                0.0,
+                0.0,
+                1.7211
+              ]
+            },
+            "geometricError": 0.026,
+            "refine": "REPLACE",
+            "content": {
+              "uri": "../octagon-base/octagon-base_lod1.glb",
+              "boundingVolume": {
+                "box": [
+                  -0.0423,
+                  0.0009,
+                  1.6481,
+                  5.7376,
+                  0.0,
+                  0.0,
+                  0.0,
+                  5.738,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.7201
+                ]
+              },
+              "metadata": {
+                "class": "model_lod",
+                "properties": {
+                  "part_id": "octagon-base",
+                  "title": "Octagon Base",
+                  "kind": "COMPONENT",
+                  "resource_id": "cmq6hy914007u01ub7j5b9wn0",
+                  "lod": 1,
+                  "triangle_count": 977,
+                  "hausdorff_to_lod0": 0.0262,
+                  "node_id": "cmq2am0o600wt01t87y1g3vpk",
+                  "variant_id": "cmq2an6zp00wx01t8wl9n4s8o",
+                  "work_state_id": "cmq2an70q00wy01t85qdksg6a",
+                  "rating_geometry": "MUCH",
+                  "rating_surface": "MUCH",
+                  "rating_coloring": "SOME"
+                }
+              }
+            },
+            "children": [
+              {
+                "boundingVolume": {
+                  "box": [
+                    -0.0423,
+                    0.0009,
+                    1.6481,
+                    5.7386,
+                    0.0,
+                    0.0,
+                    0.0,
+                    5.739,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.7211
+                  ]
+                },
+                "geometricError": 0.0,
+                "refine": "REPLACE",
+                "content": {
+                  "uri": "../octagon-base/octagon-base_lod0.glb",
+                  "boundingVolume": {
+                    "box": [
+                      -0.0423,
+                      0.0009,
+                      1.6481,
+                      5.7376,
+                      0.0,
+                      0.0,
+                      0.0,
+                      5.738,
+                      0.0,
+                      0.0,
+                      0.0,
+                      1.7201
+                    ]
+                  },
+                  "metadata": {
+                    "class": "model_lod",
+                    "properties": {
+                      "part_id": "octagon-base",
+                      "title": "Octagon Base",
+                      "kind": "COMPONENT",
+                      "resource_id": "cmq6hy914007u01ub7j5b9wn0",
+                      "lod": 0,
+                      "triangle_count": 1496,
+                      "hausdorff_to_lod0": 0.0,
+                      "node_id": "cmq2am0o600wt01t87y1g3vpk",
+                      "variant_id": "cmq2an6zp00wx01t8wl9n4s8o",
+                      "work_state_id": "cmq2an70q00wy01t85qdksg6a",
+                      "rating_geometry": "MUCH",
+                      "rating_surface": "MUCH",
+                      "rating_coloring": "SOME"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
+  "id": "oktagon-footprints",
+  "title": "Octagon of Ephesus, 2D footprints of the 3D models",
+  "description": "The ground footprint of each Octagon model, derived from its full mesh. It gives the 3D collection a 2D layer that any web map can draw.",
+  "license": "other",
+  "keywords": [
+    "footprint",
+    "reconstruction",
+    "ephesus",
+    "idovir"
+  ],
+  "providers": [
+    {
+      "name": "7reasons GmbH",
+      "description": "3D artists named as authors of the models in IDOVIR.",
+      "url": "https://www.7reasons.net/",
+      "roles": [
+        "producer"
+      ]
+    },
+    {
+      "name": "IDOVIR",
+      "description": "Infrastructure for Documentation of Virtual Reconstructions. It stores the paradata and converts each upload to GLB.",
+      "url": "https://idovir.com/",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "Portolan 3D proof of concept",
+      "description": "Converted the IDOVIR models to the candidate cloud-native 3D formats.",
+      "url": "https://github.com/yharby/idovir-oktagon",
+      "roles": [
+        "processor",
+        "host"
+      ]
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          27.34139625,
+          37.93868431,
+          27.34152679,
+          37.9387877
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-04-25T09:23:46.068Z",
+          "2026-06-09T10:25:10.249Z"
+        ]
+      ]
+    }
+  },
+  "table:columns": [
+    {
+      "name": "part_id",
+      "type": "string",
+      "description": "The model item id in collection oktagon-3d."
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "description": "Title of the model."
+    },
+    {
+      "name": "kind",
+      "type": "string",
+      "description": "building, component, or unassigned. See idovir:kind in oktagon-3d."
+    },
+    {
+      "name": "z_min",
+      "type": "double",
+      "description": "Lowest point of the full mesh, metres above EGM2008."
+    },
+    {
+      "name": "z_max",
+      "type": "double",
+      "description": "Highest point of the full mesh, metres above EGM2008."
+    },
+    {
+      "name": "height",
+      "type": "double",
+      "description": "z_max minus z_min, in metres."
+    },
+    {
+      "name": "area_m2",
+      "type": "double",
+      "description": "Area of the footprint in square metres, in EPSG:32635."
+    },
+    {
+      "name": "source_lod",
+      "type": "int8",
+      "description": "Level of detail the footprint comes from. 0 for every row."
+    },
+    {
+      "name": "idovir_project_id",
+      "type": "string",
+      "description": "IDOVIR project id."
+    },
+    {
+      "name": "idovir_node_id",
+      "type": "string",
+      "description": "IDOVIR node id of the part. Null for a model that no node shows."
+    },
+    {
+      "name": "idovir_parent_node_id",
+      "type": "string",
+      "description": "IDOVIR id of the parent node."
+    },
+    {
+      "name": "idovir_variant_id",
+      "type": "string",
+      "description": "IDOVIR variant id."
+    },
+    {
+      "name": "idovir_work_state_id",
+      "type": "string",
+      "description": "IDOVIR work state id. Joins to components.work_state_id."
+    },
+    {
+      "name": "idovir_resource_id",
+      "type": "string",
+      "description": "IDOVIR resource id of the model. Joins to resources.resource_id."
+    },
+    {
+      "name": "idovir_media_id",
+      "type": "string",
+      "description": "IDOVIR media id of the model file."
+    },
+    {
+      "name": "idovir_resource_ref",
+      "type": "int32",
+      "description": "Reference number of the model resource in the IDOVIR project."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Union of the full-mesh triangles projected to the ground, in EPSG:32635."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Bounding box of the footprint in EPSG:32635. The GeoParquet covering column."
+    }
+  ],
+  "table:row_count": 15,
+  "assets": {
+    "data": {
+      "href": "./oktagon_footprints.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Footprints (GeoParquet)",
+      "description": "One 2D footprint per model in EPSG:32635, the union of its full-mesh triangles projected to the ground. z_min and z_max are EGM2008 heights.",
+      "file:size": 321860,
+      "file:checksum": "12209bf50adebb8385c1a80ef292e5c6d2bcf719408178432fc57b8d9186ebd223f6"
+    },
+    "visual": {
+      "href": "./oktagon_footprints.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "roles": [
+        "visual"
+      ],
+      "title": "Footprints (PMTiles)",
+      "description": "Vector tiles of the footprints for web maps, zoom 14 to 22, layer oktagon_footprints.",
+      "file:size": 50716,
+      "file:checksum": "12202b8230c5cb69a9f3f27de25e0396e8de5699bd95d8f10cd66cba6325d8dbf55a"
+    },
+    "style-default": {
+      "href": "./styles/oktagon_footprints.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "Footprints by kind",
+      "description": "MapLibre GL style. It fills the whole building and outlines each component.",
+      "file:size": 967,
+      "file:checksum": "1220cb9592d728558af1193ee9c879f3494766b3f3218a1bb549f44594b038f6e186"
+    },
+    "thumbnail": {
+      "href": "./thumbnail.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "title": "Thumbnail",
+      "description": "The footprints drawn with the default style.",
+      "file:size": 54895,
+      "file:checksum": "1220533e74d7fcde7b1c936189ab99ee0b2ab4af4dc753163997f7938878a5513425"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./oktagon_footprints.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Footprints (PMTiles)",
+      "pmtiles:layers": [
+        "oktagon_footprints"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://idovir.com/p/cmnlpavw901h7k27vp7suhcnw",
+      "type": "text/html",
+      "title": "Octagon project in IDOVIR"
+    },
+    {
+      "rel": "license",
+      "href": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "type": "text/html",
+      "title": "Copyright Not Evaluated. IDOVIR shows no license for these models."
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Guidance for AI agents"
+    }
+  ],
+  "updated": "2026-12-15T14:23:47Z"
+}

@@ -1,0 +1,181 @@
+{
+  "id": "idovir_oktagon",
+  "name": "IDOVIR Oktagon 3D Tiles metadata",
+  "description": "IDOVIR identifiers, levels of detail, and plausibility ratings for the Oktagon models.",
+  "version": "0.1.0",
+  "enums": {
+    "plausibility": {
+      "description": "IDOVIR plausibility scale. The same scale applies to each rating group.",
+      "valueType": "UINT8",
+      "values": [
+        {
+          "name": "HYPOTHETICAL",
+          "value": 0,
+          "description": "Hypothetical \u2013 nothing handed-down"
+        },
+        {
+          "name": "LITTLE",
+          "value": 1,
+          "description": "Little handed-down"
+        },
+        {
+          "name": "SOME",
+          "value": 2,
+          "description": "Some handed-down"
+        },
+        {
+          "name": "MUCH",
+          "value": 3,
+          "description": "Much handed-down"
+        },
+        {
+          "name": "COMPLETE",
+          "value": 4,
+          "description": "Very good / completely handed-down"
+        }
+      ]
+    },
+    "part_kind": {
+      "description": "The role of a model in the IDOVIR project.",
+      "values": [
+        {
+          "name": "BUILDING",
+          "value": 0,
+          "description": "The complete building model"
+        },
+        {
+          "name": "COMPONENT",
+          "value": 1,
+          "description": "A component node under the building"
+        },
+        {
+          "name": "UNASSIGNED",
+          "value": 2,
+          "description": "A model that IDOVIR does not link to a node"
+        }
+      ]
+    }
+  },
+  "classes": {
+    "project": {
+      "description": "The IDOVIR project and the placement of its models.",
+      "properties": {
+        "project_id": {
+          "type": "STRING",
+          "description": "IDOVIR project id",
+          "required": true
+        },
+        "project_title": {
+          "type": "STRING",
+          "description": "IDOVIR project title",
+          "required": true,
+          "semantic": "NAME"
+        },
+        "crs": {
+          "type": "STRING",
+          "description": "Geocentric CRS of the tileset",
+          "required": true,
+          "semantic": "TILESET_CRS_GEOCENTRIC"
+        },
+        "anchor_lon": {
+          "type": "SCALAR",
+          "componentType": "FLOAT64",
+          "description": "Anchor longitude, WGS 84 degrees",
+          "required": true
+        },
+        "anchor_lat": {
+          "type": "SCALAR",
+          "componentType": "FLOAT64",
+          "description": "Anchor latitude, WGS 84 degrees",
+          "required": true
+        },
+        "anchor_ellipsoidal_height": {
+          "type": "SCALAR",
+          "componentType": "FLOAT64",
+          "description": "Height of the model base (glTF y = 0) above the WGS 84 ellipsoid, metres",
+          "required": true
+        },
+        "placement_caveat": {
+          "type": "STRING",
+          "description": "Known limits of the placement",
+          "required": false
+        }
+      }
+    },
+    "model_lod": {
+      "description": "One level of detail of one IDOVIR model.",
+      "properties": {
+        "part_id": {
+          "type": "STRING",
+          "description": "Part id in staging/parts.json and in the catalog",
+          "required": true,
+          "semantic": "ID"
+        },
+        "title": {
+          "type": "STRING",
+          "description": "Part title from IDOVIR",
+          "required": true,
+          "semantic": "NAME"
+        },
+        "kind": {
+          "type": "ENUM",
+          "enumType": "part_kind",
+          "required": true
+        },
+        "node_id": {
+          "type": "STRING",
+          "description": "IDOVIR node id",
+          "required": false
+        },
+        "variant_id": {
+          "type": "STRING",
+          "description": "IDOVIR variant id",
+          "required": false
+        },
+        "work_state_id": {
+          "type": "STRING",
+          "description": "IDOVIR work state id",
+          "required": false
+        },
+        "resource_id": {
+          "type": "STRING",
+          "description": "IDOVIR resource id of the model file",
+          "required": true
+        },
+        "lod": {
+          "type": "SCALAR",
+          "componentType": "UINT8",
+          "required": true,
+          "description": "Level of detail. 0 is the full mesh. 1 keeps about 25 percent of the triangles. 2 keeps about 5 percent."
+        },
+        "triangle_count": {
+          "type": "SCALAR",
+          "componentType": "UINT32",
+          "required": true,
+          "description": "Number of triangles in the content"
+        },
+        "hausdorff_to_lod0": {
+          "type": "SCALAR",
+          "componentType": "FLOAT32",
+          "required": true,
+          "description": "Estimated Hausdorff distance from this level to LOD0, metres"
+        },
+        "rating_geometry": {
+          "type": "ENUM",
+          "enumType": "plausibility",
+          "description": "IDOVIR plausibility of the geometry"
+        },
+        "rating_surface": {
+          "type": "ENUM",
+          "enumType": "plausibility",
+          "description": "IDOVIR plausibility of the surface structure"
+        },
+        "rating_coloring": {
+          "type": "ENUM",
+          "enumType": "plausibility",
+          "description": "IDOVIR plausibility of the coloring"
+        }
+      }
+    }
+  }
+}

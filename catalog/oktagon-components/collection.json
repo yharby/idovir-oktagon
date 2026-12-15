@@ -1,0 +1,220 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "oktagon-components",
+  "title": "Octagon of Ephesus, reconstruction components",
+  "description": "One row for each IDOVIR work state of the Octagon reconstruction: the part, the authors' argument, the number of cited sources, and the plausibility ratings for geometry, surface, and coloring.",
+  "license": "other",
+  "keywords": [
+    "paradata",
+    "reconstruction",
+    "ephesus",
+    "idovir",
+    "tabular"
+  ],
+  "providers": [
+    {
+      "name": "7reasons GmbH",
+      "description": "3D artists named as authors of the models in IDOVIR.",
+      "url": "https://www.7reasons.net/",
+      "roles": [
+        "producer"
+      ]
+    },
+    {
+      "name": "IDOVIR",
+      "description": "Infrastructure for Documentation of Virtual Reconstructions. It stores the paradata and converts each upload to GLB.",
+      "url": "https://idovir.com/",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "Portolan 3D proof of concept",
+      "description": "Converted the IDOVIR models to the candidate cloud-native 3D formats.",
+      "url": "https://github.com/yharby/idovir-oktagon",
+      "roles": [
+        "processor",
+        "host"
+      ]
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          27.34139625,
+          37.93868431,
+          27.34152679,
+          37.9387877
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-04-25T09:23:46.068Z",
+          "2026-06-09T10:25:10.249Z"
+        ]
+      ]
+    }
+  },
+  "table:columns": [
+    {
+      "name": "node_id",
+      "type": "string",
+      "description": "IDOVIR node id. A node is one part of the reconstruction tree. The root node is the whole building."
+    },
+    {
+      "name": "parent_node_id",
+      "type": "string",
+      "description": "IDOVIR id of the parent node. Null for the root node."
+    },
+    {
+      "name": "depth",
+      "type": "int64",
+      "description": "Depth in the tree. 0 is the whole building, 1 is a component."
+    },
+    {
+      "name": "is_default_variant",
+      "type": "bool",
+      "description": "True when this variant is the one IDOVIR shows by default for the node."
+    },
+    {
+      "name": "variant_id",
+      "type": "string",
+      "description": "IDOVIR variant id. A variant is one proposal for how a part looked."
+    },
+    {
+      "name": "variant_name",
+      "type": "string",
+      "description": "Variant name as the authors wrote it, for example 7R Coloumn."
+    },
+    {
+      "name": "work_state_id",
+      "type": "string",
+      "description": "IDOVIR work state id. A work state is one step of work on a variant."
+    },
+    {
+      "name": "work_state_name",
+      "type": "string",
+      "description": "Work state name."
+    },
+    {
+      "name": "work_state_date",
+      "type": "string",
+      "description": "Date the work state was saved in IDOVIR, ISO 8601."
+    },
+    {
+      "name": "argumentation_en",
+      "type": "string",
+      "description": "The authors' argument for this part, in English."
+    },
+    {
+      "name": "argumentation_de",
+      "type": "null",
+      "description": "The authors' argument for this part, in German, when given."
+    },
+    {
+      "name": "source_count",
+      "type": "int64",
+      "description": "Number of sources the work state cites."
+    },
+    {
+      "name": "part_id",
+      "type": "string",
+      "description": "The model item id in collection oktagon-3d. Null when the work state shows no model."
+    },
+    {
+      "name": "model_resource_id",
+      "type": "string",
+      "description": "IDOVIR resource id of the model. Joins to resources.resource_id."
+    },
+    {
+      "name": "rating_geometry_value",
+      "type": "int64",
+      "description": "IDOVIR plausibility rating for geometry, 0 (not handed down) to 4 (completely handed down)."
+    },
+    {
+      "name": "rating_geometry_label",
+      "type": "string",
+      "description": "English label of the geometry rating."
+    },
+    {
+      "name": "rating_surface_value",
+      "type": "int64",
+      "description": "IDOVIR plausibility rating for surface, 0 (not handed down) to 4 (completely handed down)."
+    },
+    {
+      "name": "rating_surface_label",
+      "type": "string",
+      "description": "English label of the surface rating."
+    },
+    {
+      "name": "rating_coloring_value",
+      "type": "int64",
+      "description": "IDOVIR plausibility rating for coloring, 0 (not handed down) to 4 (completely handed down)."
+    },
+    {
+      "name": "rating_coloring_label",
+      "type": "string",
+      "description": "English label of the coloring rating."
+    }
+  ],
+  "table:row_count": 14,
+  "assets": {
+    "data": {
+      "href": "./components.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Octagon of Ephesus, reconstruction components (Parquet)",
+      "description": "One row for each IDOVIR work state of the Octagon reconstruction: the part, the authors' argument, the number of cited sources, and the plausibility ratings for geometry, surface, and coloring.",
+      "file:size": 11758,
+      "file:checksum": "1220b42c109f27d787210b1ff2d9a69f3c6dc095087928a2da51d27e112219513f40"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "via",
+      "href": "https://idovir.com/p/cmnlpavw901h7k27vp7suhcnw",
+      "type": "text/html",
+      "title": "Octagon project in IDOVIR"
+    },
+    {
+      "rel": "license",
+      "href": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "type": "text/html",
+      "title": "Copyright Not Evaluated. IDOVIR shows no license for these models."
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Guidance for AI agents"
+    }
+  ],
+  "updated": "2026-12-15T14:23:47Z"
+}

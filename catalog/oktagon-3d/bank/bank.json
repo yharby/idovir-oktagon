@@ -1,0 +1,536 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "bank",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          27.34143422,
+          37.938727
+        ],
+        [
+          27.34143424,
+          37.93874415
+        ],
+        [
+          27.34143316,
+          37.93874485
+        ],
+        [
+          27.34143467,
+          37.93874498
+        ],
+        [
+          27.34145,
+          37.93875708
+        ],
+        [
+          27.34144984,
+          37.93875821
+        ],
+        [
+          27.34145105,
+          37.93875744
+        ],
+        [
+          27.34147269,
+          37.93875744
+        ],
+        [
+          27.34147315,
+          37.93875824
+        ],
+        [
+          27.34147356,
+          37.9387583
+        ],
+        [
+          27.34147374,
+          37.9387571
+        ],
+        [
+          27.34148902,
+          37.93874496
+        ],
+        [
+          27.34149043,
+          37.93874508
+        ],
+        [
+          27.34149049,
+          37.93874442
+        ],
+        [
+          27.34148947,
+          37.93874414
+        ],
+        [
+          27.34148946,
+          37.938727
+        ],
+        [
+          27.34149055,
+          37.93872629
+        ],
+        [
+          27.34149036,
+          37.93872597
+        ],
+        [
+          27.34149016,
+          37.93872584
+        ],
+        [
+          27.34149,
+          37.9387258
+        ],
+        [
+          27.34148903,
+          37.93872615
+        ],
+        [
+          27.34147371,
+          37.93871404
+        ],
+        [
+          27.3414741,
+          37.9387132
+        ],
+        [
+          27.34147386,
+          37.93871294
+        ],
+        [
+          27.34147303,
+          37.93871289
+        ],
+        [
+          27.34147266,
+          37.9387137
+        ],
+        [
+          27.34145103,
+          37.9387137
+        ],
+        [
+          27.34145054,
+          37.93871289
+        ],
+        [
+          27.34145013,
+          37.93871284
+        ],
+        [
+          27.34144997,
+          37.93871404
+        ],
+        [
+          27.34143467,
+          37.93872618
+        ],
+        [
+          27.34143327,
+          37.93872606
+        ],
+        [
+          27.34143422,
+          37.938727
+        ]
+      ],
+      [
+        [
+          27.34145035,
+          37.938713
+        ],
+        [
+          27.34145035,
+          37.93871299
+        ],
+        [
+          27.34145036,
+          37.93871299
+        ],
+        [
+          27.34145035,
+          37.938713
+        ]
+      ],
+      [
+        [
+          27.34145254,
+          37.9387178
+        ],
+        [
+          27.34145252,
+          37.93871779
+        ],
+        [
+          27.34145254,
+          37.93871779
+        ],
+        [
+          27.34145254,
+          37.9387178
+        ]
+      ],
+      [
+        [
+          27.34147954,
+          37.93872976
+        ],
+        [
+          27.34147955,
+          37.93874136
+        ],
+        [
+          27.3414692,
+          37.93874958
+        ],
+        [
+          27.34145454,
+          37.93874958
+        ],
+        [
+          27.34144417,
+          37.93874139
+        ],
+        [
+          27.34144415,
+          37.93872978
+        ],
+        [
+          27.34145451,
+          37.93872156
+        ],
+        [
+          27.34146917,
+          37.93872156
+        ],
+        [
+          27.34147954,
+          37.93872976
+        ]
+      ],
+      [
+        [
+          27.34144776,
+          37.93875001
+        ],
+        [
+          27.34144777,
+          37.93875004
+        ],
+        [
+          27.34144775,
+          37.93875002
+        ],
+        [
+          27.34144776,
+          37.93875001
+        ]
+      ],
+      [
+        [
+          27.34145014,
+          37.93875769
+        ],
+        [
+          27.34145016,
+          37.93875771
+        ],
+        [
+          27.34145014,
+          37.9387577
+        ],
+        [
+          27.34145014,
+          37.93875769
+        ]
+      ],
+      [
+        [
+          27.34147299,
+          37.93875775
+        ],
+        [
+          27.34147298,
+          37.93875773
+        ],
+        [
+          27.34147302,
+          37.9387578
+        ],
+        [
+          27.34147299,
+          37.93875775
+        ]
+      ],
+      [
+        [
+          27.34147309,
+          37.93871294
+        ],
+        [
+          27.34147312,
+          37.93871293
+        ],
+        [
+          27.34147311,
+          37.93871294
+        ],
+        [
+          27.34147309,
+          37.93871294
+        ]
+      ],
+      [
+        [
+          27.34147392,
+          37.93871334
+        ],
+        [
+          27.3414739,
+          37.9387134
+        ],
+        [
+          27.34147389,
+          37.9387134
+        ],
+        [
+          27.34147392,
+          37.93871334
+        ]
+      ],
+      [
+        [
+          27.34147317,
+          37.9387134
+        ],
+        [
+          27.34147316,
+          37.9387134
+        ],
+        [
+          27.34147318,
+          37.93871335
+        ],
+        [
+          27.34147317,
+          37.9387134
+        ]
+      ],
+      [
+        [
+          27.34149006,
+          37.93872588
+        ],
+        [
+          27.34149006,
+          37.93872587
+        ],
+        [
+          27.34149007,
+          37.93872588
+        ],
+        [
+          27.34149006,
+          37.93872588
+        ]
+      ],
+      [
+        [
+          27.34149045,
+          37.93874448
+        ],
+        [
+          27.34149044,
+          37.93874448
+        ],
+        [
+          27.34149044,
+          37.93874447
+        ],
+        [
+          27.34149045,
+          37.93874448
+        ]
+      ],
+      [
+        [
+          27.3414902,
+          37.93874449
+        ],
+        [
+          27.34149019,
+          37.9387445
+        ],
+        [
+          27.34149019,
+          37.93874449
+        ],
+        [
+          27.3414902,
+          37.93874449
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    27.34143312,
+    37.93871281,
+    58.589,
+    27.34149059,
+    37.93875833,
+    59.204
+  ],
+  "properties": {
+    "title": "7R Bank",
+    "description": "Based on the standing remains  of the octagon in its early phase",
+    "datetime": "2026-04-25T09:41:57.343Z",
+    "created": "2026-04-25T09:23:45.849Z",
+    "updated": "2026-04-25T09:28:27.211Z",
+    "proj:code": "EPSG:32635",
+    "idovir:kind": "component",
+    "idovir:node_id": "cmoe58la902mfzfd5jg2i2d19",
+    "idovir:variant_id": "cmoe5had002oazfd5syx89ro3",
+    "idovir:work_state_id": "cmoe5hae902obzfd5xhbdcm7m",
+    "idovir:resource_id": "cmoe4tw6w02klzfd5ze8ddiy7",
+    "idovir:ref_number": 32,
+    "idovir:original_format": "obj",
+    "idovir:plausibility": {
+      "geometry": {
+        "value": 2,
+        "label": "Some handed-down"
+      },
+      "surface": {
+        "value": 3,
+        "label": "Much handed-down"
+      },
+      "coloring": {
+        "value": 2,
+        "label": "Some handed-down"
+      }
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "via",
+      "href": "https://idovir.com/p/cmnlpavw901h7k27vp7suhcnw",
+      "type": "text/html",
+      "title": "Octagon project in IDOVIR"
+    }
+  ],
+  "assets": {
+    "lod0": {
+      "href": "./bank_lod0.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "data"
+      ],
+      "title": "GLB, level of detail 0",
+      "description": "Level of detail 0, full mesh (5,813 triangles). Draco-compressed, Y-up, metres, origin at the anchor in tools/placement.json.",
+      "file:size": 300384,
+      "file:checksum": "12209a9d07a266c5b7b824949f4115ad74dc5324985d0c72441d6fbc611200a6e3eb"
+    },
+    "lod1": {
+      "href": "./bank_lod1.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "data"
+      ],
+      "title": "GLB, level of detail 1",
+      "description": "Level of detail 1, about 25 percent of the triangles (1,453 triangles). Draco-compressed, Y-up, metres, origin at the anchor in tools/placement.json.",
+      "file:size": 98012,
+      "file:checksum": "1220c287e17262a7a9740c22e0b3b63179b78f47348ddd09ca23029ebaea1a27091e"
+    },
+    "lod2": {
+      "href": "./bank_lod2.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "data",
+        "visual"
+      ],
+      "title": "GLB, level of detail 2",
+      "description": "Level of detail 2, about 5 percent of the triangles (1,000 triangles). Draco-compressed, Y-up, metres, origin at the anchor in tools/placement.json.",
+      "file:size": 21580,
+      "file:checksum": "122080461a50b3b70c7c4aa24189fafe13a080ea8a848d851aa2abab91e611f96052"
+    },
+    "thumbnail": {
+      "href": "./thumbnail.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "title": "Thumbnail",
+      "description": "Workbench render of level of detail 1.",
+      "file:size": 36628,
+      "file:checksum": "12201bc9d89f2198fa87d8b4bd3263b96cd1357e47e62be27857f46bef15866eda8d"
+    },
+    "source-glb": {
+      "href": "https://bucket.idovir.com/ighk250SfPGe6uv0/Oct_Bank.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "source"
+      ],
+      "title": "GLB from IDOVIR",
+      "description": "The GLB that IDOVIR converted from the upload. Its textures are separate files beside it.",
+      "file:size": 77640,
+      "file:checksum": "1220e7fa58b0ff083bf55fb625ec2a50baf4b60b089878b1ef21390943b01a08428d"
+    },
+    "source-upload": {
+      "href": "https://bucket.idovir.com/ighk250SfPGe6uv0/Oct_Bank.zip",
+      "type": "application/zip",
+      "roles": [
+        "source"
+      ],
+      "title": "Original upload",
+      "description": "The file the authors uploaded to IDOVIR (obj with textures, zipped).",
+      "file:size": 2589569,
+      "file:checksum": "1220e4f51a7b2bf7d6e1df770e243c0a5d45cdb664b8ab0dc245be8cf42a87e01ab2"
+    },
+    "idovir-render": {
+      "href": "https://bucket.idovir.com/ighk250SfPGe6uv0/web_render.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "overview"
+      ],
+      "title": "IDOVIR render",
+      "description": "The render that IDOVIR shows for this model.",
+      "file:size": 44358,
+      "file:checksum": "1220c2c2de59c594464a75da0ac63444650bbbae27ab4bc669cd10add0f7656e06ea"
+    },
+    "evidence-27": {
+      "href": "https://bucket.idovir.com/uTcOOfmklfh7suWj/web_Octogonthuer.webp",
+      "type": "image/jpeg",
+      "roles": [
+        "metadata"
+      ],
+      "title": "Evidence 27, Octogon",
+      "description": "A source that the reconstruction cites (drawnReconstruction). Stored in IDOVIR.",
+      "file:size": 29018,
+      "file:checksum": "12204c7336858a3b0a9446c34ede98d6b570e67b218e303eba8790d9f03ef1c59ed8"
+    }
+  },
+  "collection": "oktagon-3d"
+}

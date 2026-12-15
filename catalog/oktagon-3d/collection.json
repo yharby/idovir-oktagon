@@ -1,0 +1,440 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "oktagon-3d",
+  "title": "Octagon of Ephesus, 3D reconstruction models",
+  "description": "The 3D reconstruction of the Octagon, a Roman tomb monument on the Curetes Street in Ephesus, as documented in IDOVIR. One item for the whole building, one for each reconstructed component, and one for an earlier upload of the bull frieze. Each model is published at three levels of detail, and the collection holds the same geometry in each candidate cloud-native 3D format.",
+  "license": "other",
+  "keywords": [
+    "3d",
+    "reconstruction",
+    "cultural heritage",
+    "ephesus",
+    "paradata",
+    "idovir"
+  ],
+  "providers": [
+    {
+      "name": "7reasons GmbH",
+      "description": "3D artists named as authors of the models in IDOVIR.",
+      "url": "https://www.7reasons.net/",
+      "roles": [
+        "producer"
+      ]
+    },
+    {
+      "name": "IDOVIR",
+      "description": "Infrastructure for Documentation of Virtual Reconstructions. It stores the paradata and converts each upload to GLB.",
+      "url": "https://idovir.com/",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "Portolan 3D proof of concept",
+      "description": "Converted the IDOVIR models to the candidate cloud-native 3D formats.",
+      "url": "https://github.com/yharby/idovir-oktagon",
+      "roles": [
+        "processor",
+        "host"
+      ]
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          27.34139625,
+          37.93868431,
+          54.448,
+          27.34152679,
+          37.9387877,
+          69.832
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-04-25T09:23:46.068Z",
+          "2026-06-09T10:25:10.249Z"
+        ]
+      ]
+    }
+  },
+  "summaries": {
+    "idovir:kind": [
+      "building",
+      "component",
+      "unassigned"
+    ]
+  },
+  "assets": {
+    "tileset": {
+      "href": "./3dtiles/tileset.json",
+      "type": "application/json",
+      "roles": [
+        "data",
+        "visual"
+      ],
+      "title": "3D Tiles 1.1 tileset, whole building",
+      "description": "OGC 3D Tiles 1.1 tileset of the whole building. It refines from level of detail 2 to 0 and points to the item GLB files, so it copies no geometry. No IANA media type exists for a tileset, so the type is plain JSON.",
+      "file:size": 4819,
+      "file:checksum": "1220adb5850489a989e2edd652bdbd6eaefbfc6454391ac2a0594cd0de7e487cb2f0"
+    },
+    "tileset-components": {
+      "href": "./3dtiles/components.json",
+      "type": "application/json",
+      "roles": [
+        "data",
+        "visual"
+      ],
+      "title": "3D Tiles 1.1 tileset, components",
+      "description": "The 13 components as separate tiles, each with three levels of detail. Load it instead of the building tileset, not with it, because both cover the same place.",
+      "file:size": 67917,
+      "file:checksum": "12209c36e081135e0f14c177e8e77c6e2279d1a0fafc8edc02f9d2dcf2f6f25316be"
+    },
+    "tileset-unassigned": {
+      "href": "./3dtiles/unassigned.json",
+      "type": "application/json",
+      "roles": [
+        "data",
+        "visual"
+      ],
+      "title": "3D Tiles 1.1 tileset, earlier bull frieze upload",
+      "description": "The earlier upload of the bull frieze (IDOVIR resource 34). It covers the same place as the bull frieze component.",
+      "file:size": 4789,
+      "file:checksum": "122064063bb9f71b2fae33733ba9820f01b54678546d9e55ff72c2a40d2c183de04d"
+    },
+    "tileset-schema": {
+      "href": "./3dtiles/schema.json",
+      "type": "application/json",
+      "roles": [
+        "metadata"
+      ],
+      "title": "3D Tiles metadata schema",
+      "description": "The 3D Tiles 1.1 metadata schema that the three tilesets share. It holds the IDOVIR ids and the plausibility scale.",
+      "file:size": 5312,
+      "file:checksum": "1220c53010e369cea9ec81ab841c34f7d3d065944a14aa967623673461d353649e7b"
+    },
+    "cityjson": {
+      "href": "./oktagon.city.json",
+      "type": "application/city+json",
+      "roles": [
+        "data"
+      ],
+      "title": "CityJSON 2.0",
+      "description": "The building and its parts as CityJSON 2.0 objects in EPSG:32635, with geometry at several levels of detail and the IDOVIR paradata as attributes.",
+      "file:size": 277227086,
+      "file:checksum": "1220ef01fa9db9a450269d53bcf6a6089171aebd2d52fad12fd51ed1b08026e8306b"
+    },
+    "cityjsonseq": {
+      "href": "./oktagon.city.jsonl",
+      "type": "application/city+json-seq",
+      "roles": [
+        "data"
+      ],
+      "title": "CityJSONSeq",
+      "description": "The CityJSON content as a CityJSON Text Sequence, one feature per line.",
+      "file:size": 274126953,
+      "file:checksum": "12208a8df821680fdfafc28b6bdd17184541ae107e0c55d123fe20ef8b69b113cc8d"
+    },
+    "flatcitybuf": {
+      "href": "./oktagon.fcb",
+      "type": "application/octet-stream",
+      "roles": [
+        "data"
+      ],
+      "title": "FlatCityBuf",
+      "description": "The CityJSON content as FlatCityBuf, with a spatial index and an attribute index for HTTP range reads. No media type is registered for FlatCityBuf.",
+      "file:size": 231096204,
+      "file:checksum": "1220bfd2e34ae8e47f23845cd92983327a7b85faf349468c128c285199161395501e"
+    },
+    "mesh-geoparquet": {
+      "href": "./oktagon_mesh.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Triangle mesh as GeoParquet",
+      "description": "Every model at every level of detail as MULTIPOLYGON Z triangles in EPSG:32635 with EGM2008 heights. Textures are not kept.",
+      "file:size": 75289335,
+      "file:checksum": "12209b77e89c2b75c7048672a99f844befe148e476f261e54d024ce2173643c384bb",
+      "table:columns": [
+        {
+          "name": "part_id",
+          "type": "string",
+          "description": "The model item id in collection oktagon-3d."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "description": "Title of the model."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "description": "building, component, or unassigned. See idovir:kind in oktagon-3d."
+        },
+        {
+          "name": "lod",
+          "type": "int8",
+          "description": "Level of detail, 0 (full mesh) to 2. The same levels as the item GLB assets."
+        },
+        {
+          "name": "primitive",
+          "type": "string",
+          "description": "Name of the glTF mesh primitive that the triangles come from."
+        },
+        {
+          "name": "material",
+          "type": "string",
+          "description": "Name of the glTF material of the primitive."
+        },
+        {
+          "name": "textured",
+          "type": "bool",
+          "description": "True when the material has a base colour texture. The texture is not in this file."
+        },
+        {
+          "name": "base_color",
+          "type": "fixed_size_list<element: float>[4]",
+          "description": "glTF base colour factor of the material, RGBA from 0 to 1."
+        },
+        {
+          "name": "chunk",
+          "type": "int32",
+          "description": "Index of the chunk in the primitive. A chunk holds at most 5,000 triangles."
+        },
+        {
+          "name": "triangle_count",
+          "type": "int32",
+          "description": "Number of triangles in the row."
+        },
+        {
+          "name": "idovir_project_id",
+          "type": "string",
+          "description": "IDOVIR project id."
+        },
+        {
+          "name": "idovir_node_id",
+          "type": "string",
+          "description": "IDOVIR node id of the part. Null for a model that no node shows."
+        },
+        {
+          "name": "idovir_parent_node_id",
+          "type": "string",
+          "description": "IDOVIR id of the parent node."
+        },
+        {
+          "name": "idovir_variant_id",
+          "type": "string",
+          "description": "IDOVIR variant id."
+        },
+        {
+          "name": "idovir_work_state_id",
+          "type": "string",
+          "description": "IDOVIR work state id. Joins to components.work_state_id."
+        },
+        {
+          "name": "idovir_resource_id",
+          "type": "string",
+          "description": "IDOVIR resource id of the model. Joins to resources.resource_id."
+        },
+        {
+          "name": "idovir_media_id",
+          "type": "string",
+          "description": "IDOVIR media id of the model file."
+        },
+        {
+          "name": "idovir_resource_ref",
+          "type": "int32",
+          "description": "Reference number of the model resource in the IDOVIR project."
+        },
+        {
+          "name": "geometry",
+          "type": "binary",
+          "description": "The triangles as MULTIPOLYGON Z, one polygon per triangle. EPSG:32635 with EGM2008 heights."
+        },
+        {
+          "name": "bbox",
+          "type": "struct<xmin: double, ymin: double, zmin: double, xmax: double, ymax: double, zmax: double>",
+          "description": "Bounding box of the row in EPSG:32635, with zmin and zmax. The GeoParquet covering column."
+        }
+      ]
+    },
+    "copc-sample": {
+      "href": "./oktagon_sample.copc.laz",
+      "type": "application/vnd.laszip+copc",
+      "roles": [
+        "data"
+      ],
+      "title": "Synthetic point cloud sample (COPC)",
+      "description": "Points sampled from the surface of the full building mesh. This is a synthetic sample made to test the COPC path, not a laser scan.",
+      "file:size": 24893240,
+      "file:checksum": "122036508a09f6729ebdda80cfec7d1e16c0815fcee07f1731d3816932ef8024f0ef"
+    },
+    "style-textured": {
+      "href": "./styles-3dtiles/textured.json",
+      "type": "application/json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "Model textures (3D Tiles style)",
+      "description": "A 3D Tiles Styling document for the tilesets. It shows every model with its own materials and textures.",
+      "file:size": 21,
+      "file:checksum": "1220875173f79f1042099d22ac36f7d019d2687053e3107d0de802f651887d21a33a"
+    },
+    "thumbnail": {
+      "href": "./thumbnail.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "title": "Thumbnail",
+      "description": "Workbench render of the whole building at level of detail 1.",
+      "file:size": 195811,
+      "file:checksum": "12203ce3fde453fe445e9538d1385af48600f417252e74c3b31485a51bd4804cb9dc"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./octagon/octagon.json",
+      "type": "application/geo+json",
+      "title": "Octagon, complete reconstruction"
+    },
+    {
+      "rel": "item",
+      "href": "./octagon-bullfrieze/octagon-bullfrieze.json",
+      "type": "application/geo+json",
+      "title": "Octagon Bullfrieze"
+    },
+    {
+      "rel": "item",
+      "href": "./coloumn/coloumn.json",
+      "type": "application/geo+json",
+      "title": "7R Coloumn"
+    },
+    {
+      "rel": "item",
+      "href": "./sima-geisipodes/sima-geisipodes.json",
+      "type": "application/geo+json",
+      "title": "7R Sima Geisipodes"
+    },
+    {
+      "rel": "item",
+      "href": "./roof/roof.json",
+      "type": "application/geo+json",
+      "title": "7R Roof"
+    },
+    {
+      "rel": "item",
+      "href": "./crown/crown.json",
+      "type": "application/geo+json",
+      "title": "7R Crown"
+    },
+    {
+      "rel": "item",
+      "href": "./friez/friez.json",
+      "type": "application/geo+json",
+      "title": "7R Friez"
+    },
+    {
+      "rel": "item",
+      "href": "./cornice/cornice.json",
+      "type": "application/geo+json",
+      "title": "7R Cornice"
+    },
+    {
+      "rel": "item",
+      "href": "./stairs/stairs.json",
+      "type": "application/geo+json",
+      "title": "7R Stairs"
+    },
+    {
+      "rel": "item",
+      "href": "./bank/bank.json",
+      "type": "application/geo+json",
+      "title": "7R Bank"
+    },
+    {
+      "rel": "item",
+      "href": "./cella/cella.json",
+      "type": "application/geo+json",
+      "title": "7R  Cella"
+    },
+    {
+      "rel": "item",
+      "href": "./gravechamber/gravechamber.json",
+      "type": "application/geo+json",
+      "title": "Gravechamber"
+    },
+    {
+      "rel": "item",
+      "href": "./casettes/casettes.json",
+      "type": "application/geo+json",
+      "title": "7R Casettes"
+    },
+    {
+      "rel": "item",
+      "href": "./octagon-base/octagon-base.json",
+      "type": "application/geo+json",
+      "title": "Octagon Base"
+    },
+    {
+      "rel": "item",
+      "href": "./octagon-bulls-friez-ref34/octagon-bulls-friez-ref34.json",
+      "type": "application/geo+json",
+      "title": "Octagon Bulls Friez"
+    },
+    {
+      "rel": "item",
+      "href": "./oktagon.cityparquet/metadata.json",
+      "type": "application/geo+json",
+      "title": "Octagon of Ephesus as CityParquet"
+    },
+    {
+      "rel": "via",
+      "href": "https://idovir.com/p/cmnlpavw901h7k27vp7suhcnw",
+      "type": "text/html",
+      "title": "Octagon project in IDOVIR"
+    },
+    {
+      "rel": "license",
+      "href": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "type": "text/html",
+      "title": "Copyright Not Evaluated. IDOVIR shows no license for these models."
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Guidance for AI agents"
+    }
+  ],
+  "updated": "2026-12-15T14:23:47Z"
+}

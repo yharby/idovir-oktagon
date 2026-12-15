@@ -1,0 +1,296 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "casettes",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          27.34144602,
+          37.93876603
+        ],
+        [
+          27.34147785,
+          37.93876597
+        ],
+        [
+          27.34150031,
+          37.93874811
+        ],
+        [
+          27.34150024,
+          37.9387229
+        ],
+        [
+          27.34147769,
+          37.93870511
+        ],
+        [
+          27.34144585,
+          37.93870517
+        ],
+        [
+          27.34142339,
+          37.93872303
+        ],
+        [
+          27.34142346,
+          37.93874824
+        ],
+        [
+          27.34144602,
+          37.93876603
+        ]
+      ],
+      [
+        [
+          27.34146766,
+          37.93871066
+        ],
+        [
+          27.34146766,
+          37.93871064
+        ],
+        [
+          27.34146798,
+          37.93871047
+        ],
+        [
+          27.34146766,
+          37.93871066
+        ]
+      ],
+      [
+        [
+          27.34146283,
+          37.93871331
+        ],
+        [
+          27.34146347,
+          37.93871295
+        ],
+        [
+          27.3414635,
+          37.93871295
+        ],
+        [
+          27.34146283,
+          37.93871331
+        ]
+      ],
+      [
+        [
+          27.34145399,
+          37.93871818
+        ],
+        [
+          27.34145401,
+          37.93871818
+        ],
+        [
+          27.341453,
+          37.93871874
+        ],
+        [
+          27.34145399,
+          37.93871818
+        ]
+      ],
+      [
+        [
+          27.34147062,
+          37.9387187
+        ],
+        [
+          27.34148311,
+          37.93872856
+        ],
+        [
+          27.34148314,
+          37.93874252
+        ],
+        [
+          27.34147071,
+          37.9387524
+        ],
+        [
+          27.34145308,
+          37.93875243
+        ],
+        [
+          27.3414406,
+          37.93874259
+        ],
+        [
+          27.34144056,
+          37.93872862
+        ],
+        [
+          27.341453,
+          37.93871874
+        ],
+        [
+          27.34147062,
+          37.9387187
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    27.34142339,
+    37.93870511,
+    63.317,
+    27.34150031,
+    37.93876603,
+    63.435
+  ],
+  "properties": {
+    "title": "7R Casettes",
+    "description": "Based on the existing remains  of the octagon in its early phase",
+    "datetime": "2026-04-25T09:46:30.257Z",
+    "created": "2026-04-25T09:23:46.116Z",
+    "updated": "2026-04-25T09:29:55.833Z",
+    "proj:code": "EPSG:32635",
+    "idovir:kind": "component",
+    "idovir:node_id": "cmoe59og702mozfd5539smdsy",
+    "idovir:variant_id": "cmoe5n4ye02pdzfd5zn9kr614",
+    "idovir:work_state_id": "cmoe5n4z602pezfd5w0e26o3e",
+    "idovir:resource_id": "cmoe4tweb02kozfd5cnnips3a",
+    "idovir:ref_number": 35,
+    "idovir:original_format": "obj",
+    "idovir:plausibility": {
+      "geometry": {
+        "value": 3,
+        "label": "Much handed-down"
+      },
+      "surface": {
+        "value": 2,
+        "label": "Some handed-down"
+      },
+      "coloring": {
+        "value": 3,
+        "label": "Much handed-down"
+      }
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "via",
+      "href": "https://idovir.com/p/cmnlpavw901h7k27vp7suhcnw",
+      "type": "text/html",
+      "title": "Octagon project in IDOVIR"
+    }
+  ],
+  "assets": {
+    "lod0": {
+      "href": "./casettes_lod0.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "data"
+      ],
+      "title": "GLB, level of detail 0",
+      "description": "Level of detail 0, full mesh (10,000 triangles). Draco-compressed, Y-up, metres, origin at the anchor in tools/placement.json.",
+      "file:size": 384788,
+      "file:checksum": "12201cd9a5d4481654c2764ab932d89f1279ff2f7d7ca988f77d3ff674d7d6850263"
+    },
+    "lod1": {
+      "href": "./casettes_lod1.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "data"
+      ],
+      "title": "GLB, level of detail 1",
+      "description": "Level of detail 1, about 25 percent of the triangles (2,500 triangles). Draco-compressed, Y-up, metres, origin at the anchor in tools/placement.json.",
+      "file:size": 96564,
+      "file:checksum": "12206fa0b45833a6b609e5fe08ff9341683bfbcb209d4c735880f2af323e210f704e"
+    },
+    "lod2": {
+      "href": "./casettes_lod2.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "data",
+        "visual"
+      ],
+      "title": "GLB, level of detail 2",
+      "description": "Level of detail 2, about 5 percent of the triangles (1,000 triangles). Draco-compressed, Y-up, metres, origin at the anchor in tools/placement.json.",
+      "file:size": 16844,
+      "file:checksum": "12205d804e120fefebd7fef8f6a9dc4c4d894024c00f1bcb5f1bc0cdfd0cb226e8c3"
+    },
+    "thumbnail": {
+      "href": "./thumbnail.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "title": "Thumbnail",
+      "description": "Workbench render of level of detail 1.",
+      "file:size": 30758,
+      "file:checksum": "12202d553df6a5fbc20413492c7590211e1d9cf515bff447fce85838dfbeee9c5d72"
+    },
+    "source-glb": {
+      "href": "https://bucket.idovir.com/2dCCveewxFhbSgMo/Oct_Casettes.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "source"
+      ],
+      "title": "GLB from IDOVIR",
+      "description": "The GLB that IDOVIR converted from the upload. Its textures are separate files beside it.",
+      "file:size": 168440,
+      "file:checksum": "1220a03deb0fdc92abc8aa6db718efc4b8a6f883cac3586834c7f304352599777587"
+    },
+    "source-upload": {
+      "href": "https://bucket.idovir.com/2dCCveewxFhbSgMo/Oct_Casettes.zip",
+      "type": "application/zip",
+      "roles": [
+        "source"
+      ],
+      "title": "Original upload",
+      "description": "The file the authors uploaded to IDOVIR (obj with textures, zipped).",
+      "file:size": 2666321,
+      "file:checksum": "1220195a04486f033b68b1c40546d317921ce08cd54a14100d1d09cdb3c1e9500f62"
+    },
+    "idovir-render": {
+      "href": "https://bucket.idovir.com/2dCCveewxFhbSgMo/web_render.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "overview"
+      ],
+      "title": "IDOVIR render",
+      "description": "The render that IDOVIR shows for this model.",
+      "file:size": 48260,
+      "file:checksum": "1220bb4eafb9277eb7197e82ba48c82dcdefa6bf7456dd630b565c1f752f8ca6e5b3"
+    },
+    "evidence-10": {
+      "href": "https://bucket.idovir.com/d67dljPa2IktukLw/web_octagon_4.webp",
+      "type": "image/jpeg",
+      "roles": [
+        "metadata"
+      ],
+      "title": "Evidence 10, Octogon",
+      "description": "A source that the reconstruction cites (photograph). Stored in IDOVIR.",
+      "file:size": 284444,
+      "file:checksum": "1220b1b5bd96682f03d806886aa3b4e8e3d6482dab3f00f09880a441dc6e04827334"
+    }
+  },
+  "collection": "oktagon-3d"
+}

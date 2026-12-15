@@ -1,0 +1,193 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "stairs",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          27.34141119,
+          37.93875229
+        ],
+        [
+          27.34144096,
+          37.93877576
+        ],
+        [
+          27.34148296,
+          37.93877568
+        ],
+        [
+          27.3415126,
+          37.93875212
+        ],
+        [
+          27.34151252,
+          37.93871885
+        ],
+        [
+          27.34148275,
+          37.93869538
+        ],
+        [
+          27.34144075,
+          37.93869545
+        ],
+        [
+          27.34141111,
+          37.93871902
+        ],
+        [
+          27.34141119,
+          37.93875229
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    27.3414111,
+    37.93869538,
+    57.464,
+    27.3415126,
+    37.93877576,
+    58.627
+  ],
+  "properties": {
+    "title": "7R Stairs",
+    "description": "Based on the standing remains of the basement of the octagon in its early phase",
+    "datetime": "2026-04-25T09:39:40.652Z",
+    "created": "2026-04-25T09:40:12.755Z",
+    "updated": "2026-04-25T09:40:41.134Z",
+    "proj:code": "EPSG:32635",
+    "idovir:kind": "component",
+    "idovir:node_id": "cmoe588sw02mczfd5ojqgaqd3",
+    "idovir:variant_id": "cmoe5ecvk02nlzfd5bd2ukr1o",
+    "idovir:work_state_id": "cmoe5ecx902nmzfd5mhmxw5n1",
+    "idovir:resource_id": "cmoe5f1oz02nqzfd5hp7e04n3",
+    "idovir:ref_number": 42,
+    "idovir:original_format": "obj",
+    "idovir:plausibility": {
+      "geometry": {
+        "value": 3,
+        "label": "Much handed-down"
+      },
+      "surface": {
+        "value": 4,
+        "label": "Very good / completely handed-down"
+      },
+      "coloring": {
+        "value": 3,
+        "label": "Much handed-down"
+      }
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "via",
+      "href": "https://idovir.com/p/cmnlpavw901h7k27vp7suhcnw",
+      "type": "text/html",
+      "title": "Octagon project in IDOVIR"
+    }
+  ],
+  "assets": {
+    "lod0": {
+      "href": "./stairs_lod0.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "data"
+      ],
+      "title": "GLB, level of detail 0",
+      "description": "Level of detail 0, full mesh (182 triangles). Draco-compressed, Y-up, metres, origin at the anchor in tools/placement.json.",
+      "file:size": 246624,
+      "file:checksum": "1220e9930a4319883bae018a430fd5207620a3b699b8a7cf0419a201ffa7eb14c8e1"
+    },
+    "lod1": {
+      "href": "./stairs_lod1.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "data"
+      ],
+      "title": "GLB, level of detail 1",
+      "description": "Level of detail 1, about 25 percent of the triangles (182 triangles). Draco-compressed, Y-up, metres, origin at the anchor in tools/placement.json.",
+      "file:size": 82968,
+      "file:checksum": "12201f7a274668b21b1597e5937a47de4893839288ebfad3f9d0319539ad4c4ce9bc"
+    },
+    "lod2": {
+      "href": "./stairs_lod2.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "data",
+        "visual"
+      ],
+      "title": "GLB, level of detail 2",
+      "description": "Level of detail 2, about 5 percent of the triangles (182 triangles). Draco-compressed, Y-up, metres, origin at the anchor in tools/placement.json.",
+      "file:size": 9160,
+      "file:checksum": "122073301045ef2fe2d6b67f01aafa4bcf8299ade02f6e28d5d5748e9455d737fc74"
+    },
+    "thumbnail": {
+      "href": "./thumbnail.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "title": "Thumbnail",
+      "description": "Workbench render of level of detail 1.",
+      "file:size": 38253,
+      "file:checksum": "122091ea0e1367ca8ae57f1f7064259b7550888febc150bdcdcd3ab1c9def7db0cfd"
+    },
+    "source-glb": {
+      "href": "https://bucket.idovir.com/LZZMBeAP0QXT8cFz/Oct_Stairs.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "source"
+      ],
+      "title": "GLB from IDOVIR",
+      "description": "The GLB that IDOVIR converted from the upload. Its textures are separate files beside it.",
+      "file:size": 6084,
+      "file:checksum": "1220b521a4c1511de678d14eec30357e417b49b7762bd29a686ca3e05f5326650eed"
+    },
+    "source-upload": {
+      "href": "https://bucket.idovir.com/LZZMBeAP0QXT8cFz/Oct_Stairs.zip",
+      "type": "application/zip",
+      "roles": [
+        "source"
+      ],
+      "title": "Original upload",
+      "description": "The file the authors uploaded to IDOVIR (obj with textures, zipped).",
+      "file:size": 2471509,
+      "file:checksum": "1220ad04a36c770b1a3c01b9efd7d952ecbaf60b5daf95b608c1f67e3011c22e097c"
+    },
+    "idovir-render": {
+      "href": "https://bucket.idovir.com/LZZMBeAP0QXT8cFz/web_render.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "overview"
+      ],
+      "title": "IDOVIR render",
+      "description": "The render that IDOVIR shows for this model.",
+      "file:size": 46254,
+      "file:checksum": "1220ab90a11717d9d9f4c1acedf50210ff30ac18cda5100d8fb36abf2f92e368122e"
+    }
+  },
+  "collection": "oktagon-3d"
+}

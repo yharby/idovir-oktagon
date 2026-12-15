@@ -1,35 +1,31 @@
-# AGENTS.md — Example Catalog
+# Octagon of Ephesus, notes for agents
 
-Guidance for AI agents and automated clients working with this catalog.
-
-**One rule survives every edit to this file.** Every claim here is either quoted
-from a source or measured from the data. If you cannot point at where a fact
-came from, it does not belong in this file. An agent acting on an invented join
-key or an invented column name produces a confident wrong answer, and nothing
-downstream catches it.
+Every claim in this file is quoted from IDOVIR or measured from the data.
 
 ## What this catalog holds
 
-TODO(setup): the collections, and what each one covers. Name the public root
-URL so a client that arrived here by another route can orient itself.
+| Collection | What it holds | Data |
+|---|---|---|
+| [`oktagon-3d`](./oktagon-3d/README.md) | Octagon of Ephesus, 3D reconstruction models | 16 items, `tileset`, `tileset-components`, `tileset-unassigned`, `cityjson`, `cityjsonseq`, `flatcitybuf`, `mesh-geoparquet`, `copc-sample` |
+| [`oktagon-footprints`](./oktagon-footprints/README.md) | Octagon of Ephesus, 2D footprints of the 3D models | `data` |
+| [`oktagon-components`](./oktagon-components/README.md) | Octagon of Ephesus, reconstruction components | `data` |
+| [`oktagon-resources`](./oktagon-resources/README.md) | Octagon of Ephesus, IDOVIR resources | `data` |
 
-## How to read it
-
-TODO(setup): one worked query per format you publish, each one run against the
-published files before it was written down.
+The catalog is not hosted. Read it from a local build. The repository is https://github.com/yharby/idovir-oktagon.
 
 ## Join keys
 
-TODO(setup): the columns that join collections to each other, and their types.
-State which side is unique. If no two collections join, say that instead.
+- `oktagon-3d` item `id` equals `part_id` in oktagon-components and oktagon-resources. It is unique in oktagon-3d.
+- `components.model_resource_id` equals `resources.resource_id`. `resource_id` is unique.
+- `components.work_state_id` equals `resources.used_in[].work_state_id`. One resource can appear in many work states.
 
 ## Quirks that produce silently wrong answers
 
-TODO(setup): the traps. A projection that is not WGS84, so lengths come out in
-feet. A column whose name differs from the one the source documentation uses. A
-category field with inconsistent casing. A geometry column that GDAL names
-`geometry_bbox` where the query you copied says `bbox`. These are the entries
-that earn this file, so write them as you find them.
+- The models have no true heading. IDOVIR stores no rotation, so the build places every model with heading 0.
+- STAC `datetime` values are IDOVIR record dates, not the age of the monument. STAC cannot express a BCE date.
+- `laserScanOfArchitecturalRemains` resources are images, not point clouds.
+- The COPC file in oktagon-3d is a synthetic sample from the mesh, not a laser scan.
+- 12 resources are hidden behind the IDOVIR legal-clearance placeholder. Their URL columns are null.
 
 ## Structure
 

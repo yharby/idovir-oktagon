@@ -1,0 +1,943 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://cityjson.github.io/stac-city3d/v0.2.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "oktagon-cityparquet",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          27.34139626,
+          37.93868468
+        ],
+        [
+          27.34139671,
+          37.93878771
+        ],
+        [
+          27.34152633,
+          37.9387877
+        ],
+        [
+          27.34152633,
+          37.93868431
+        ],
+        [
+          27.34139626,
+          37.93868468
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    27.34139625,
+    37.93868431,
+    54.448,
+    27.34152679,
+    37.9387877,
+    69.832
+  ],
+  "properties": {
+    "title": "Octagon of Ephesus as CityParquet",
+    "description": "The CityJSON content as a CityParquet v0.1.0-draft package from the DuckDB cityjson extension v0.5.0. The extension wrote this item, and tools/build_stac.py added the fields a Portolan item needs.",
+    "datetime": "2026-06-09T10:25:10.249Z",
+    "proj:code": "EPSG:32635",
+    "city3d:attributes": [
+      {
+        "name": "argumentation",
+        "type": "String",
+        "description": "The authors' argument for the part, from IDOVIR."
+      },
+      {
+        "name": "height_reference",
+        "type": "String",
+        "description": "The vertical datum of the coordinates, as text. No format field states it."
+      },
+      {
+        "name": "idovir_kind",
+        "type": "String",
+        "description": "IDOVIR kind."
+      },
+      {
+        "name": "idovir_media_id",
+        "type": "String",
+        "description": "IDOVIR media id of the model file."
+      },
+      {
+        "name": "idovir_node_id",
+        "type": "String",
+        "description": "IDOVIR node id of the part. Null for a model that no node shows."
+      },
+      {
+        "name": "idovir_parent_node_id",
+        "type": "String",
+        "description": "IDOVIR id of the parent node."
+      },
+      {
+        "name": "idovir_project_id",
+        "type": "String",
+        "description": "IDOVIR project id."
+      },
+      {
+        "name": "idovir_resource_id",
+        "type": "String",
+        "description": "IDOVIR resource id of the model. Joins to resources.resource_id."
+      },
+      {
+        "name": "idovir_resource_ref",
+        "type": "Number",
+        "description": "Reference number of the model resource in the IDOVIR project."
+      },
+      {
+        "name": "idovir_variant_id",
+        "type": "String",
+        "description": "IDOVIR variant id."
+      },
+      {
+        "name": "idovir_work_state_id",
+        "type": "String",
+        "description": "IDOVIR work state id. Joins to components.work_state_id."
+      },
+      {
+        "name": "rating_coloring",
+        "type": "Number",
+        "description": "IDOVIR plausibility rating, coloring."
+      },
+      {
+        "name": "rating_coloring_label",
+        "type": "String",
+        "description": "IDOVIR plausibility rating, coloring label."
+      },
+      {
+        "name": "rating_geometry",
+        "type": "Number",
+        "description": "IDOVIR plausibility rating, geometry."
+      },
+      {
+        "name": "rating_geometry_label",
+        "type": "String",
+        "description": "IDOVIR plausibility rating, geometry label."
+      },
+      {
+        "name": "rating_surface",
+        "type": "Number",
+        "description": "IDOVIR plausibility rating, surface."
+      },
+      {
+        "name": "rating_surface_label",
+        "type": "String",
+        "description": "IDOVIR plausibility rating, surface label."
+      },
+      {
+        "name": "source",
+        "type": "String",
+        "description": "Where the object comes from."
+      },
+      {
+        "name": "source_model_url",
+        "type": "String",
+        "description": "URL of the GLB in the IDOVIR bucket."
+      },
+      {
+        "name": "source_original_url",
+        "type": "String",
+        "description": "URL of the original upload in the IDOVIR bucket."
+      },
+      {
+        "name": "title",
+        "type": "String",
+        "description": "Title of the model."
+      },
+      {
+        "name": "variant_name",
+        "type": "String",
+        "description": "IDOVIR variant name."
+      },
+      {
+        "name": "work_state_name",
+        "type": "String",
+        "description": "IDOVIR work state name."
+      }
+    ],
+    "city3d:city_objects": 15,
+    "city3d:co_types": [
+      "Building",
+      "BuildingPart",
+      "GenericCityObject"
+    ],
+    "city3d:lods": [
+      "1.2",
+      "3.1",
+      "3.2",
+      "3.3"
+    ],
+    "city3d:materials": true,
+    "city3d:semantic_surfaces": false,
+    "city3d:textures": true,
+    "cityparquet:version": "0.1.0-draft",
+    "proj:bbox": [
+      529998.6379999999,
+      4199066.92,
+      17.158,
+      530010.1129999999,
+      4199078.396,
+      32.542
+    ],
+    "proj:projjson": {
+      "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+      "area": "Between 24°E and 30°E, northern hemisphere between equator and 84°N, onshore and offshore. Belarus. Bulgaria. Central African Republic. Democratic Republic of the Congo (Zaire). Egypt. Estonia. Finland. Greece. Latvia. Lesotho. Libya. Lithuania. Moldova. Norway. Poland. Romania. Russian Federation. Sudan. Svalbard. Türkiye (Turkey). Uganda. Ukraine.",
+      "base_crs": {
+        "coordinate_system": {
+          "axis": [
+            {
+              "abbreviation": "Lat",
+              "direction": "north",
+              "name": "Geodetic latitude",
+              "unit": "degree"
+            },
+            {
+              "abbreviation": "Lon",
+              "direction": "east",
+              "name": "Geodetic longitude",
+              "unit": "degree"
+            }
+          ],
+          "subtype": "ellipsoidal"
+        },
+        "datum_ensemble": {
+          "accuracy": "2.0",
+          "ellipsoid": {
+            "inverse_flattening": 298.257223563,
+            "name": "WGS 84",
+            "semi_major_axis": 6378137
+          },
+          "id": {
+            "authority": "EPSG",
+            "code": 6326
+          },
+          "members": [
+            {
+              "id": {
+                "authority": "EPSG",
+                "code": 1166
+              },
+              "name": "World Geodetic System 1984 (Transit)"
+            },
+            {
+              "id": {
+                "authority": "EPSG",
+                "code": 1152
+              },
+              "name": "World Geodetic System 1984 (G730)"
+            },
+            {
+              "id": {
+                "authority": "EPSG",
+                "code": 1153
+              },
+              "name": "World Geodetic System 1984 (G873)"
+            },
+            {
+              "id": {
+                "authority": "EPSG",
+                "code": 1154
+              },
+              "name": "World Geodetic System 1984 (G1150)"
+            },
+            {
+              "id": {
+                "authority": "EPSG",
+                "code": 1155
+              },
+              "name": "World Geodetic System 1984 (G1674)"
+            },
+            {
+              "id": {
+                "authority": "EPSG",
+                "code": 1156
+              },
+              "name": "World Geodetic System 1984 (G1762)"
+            },
+            {
+              "id": {
+                "authority": "EPSG",
+                "code": 1309
+              },
+              "name": "World Geodetic System 1984 (G2139)"
+            },
+            {
+              "id": {
+                "authority": "EPSG",
+                "code": 1383
+              },
+              "name": "World Geodetic System 1984 (G2296)"
+            }
+          ],
+          "name": "World Geodetic System 1984 ensemble"
+        },
+        "id": {
+          "authority": "EPSG",
+          "code": 4326
+        },
+        "name": "WGS 84"
+      },
+      "bbox": {
+        "east_longitude": 30,
+        "north_latitude": 84,
+        "south_latitude": 0,
+        "west_longitude": 24
+      },
+      "conversion": {
+        "method": {
+          "id": {
+            "authority": "EPSG",
+            "code": 9807
+          },
+          "name": "Transverse Mercator"
+        },
+        "name": "UTM zone 35N",
+        "parameters": [
+          {
+            "id": {
+              "authority": "EPSG",
+              "code": 8801
+            },
+            "name": "Latitude of natural origin",
+            "unit": "degree",
+            "value": 0
+          },
+          {
+            "id": {
+              "authority": "EPSG",
+              "code": 8802
+            },
+            "name": "Longitude of natural origin",
+            "unit": "degree",
+            "value": 27
+          },
+          {
+            "id": {
+              "authority": "EPSG",
+              "code": 8805
+            },
+            "name": "Scale factor at natural origin",
+            "unit": "unity",
+            "value": 0.9996
+          },
+          {
+            "id": {
+              "authority": "EPSG",
+              "code": 8806
+            },
+            "name": "False easting",
+            "unit": "metre",
+            "value": 500000
+          },
+          {
+            "id": {
+              "authority": "EPSG",
+              "code": 8807
+            },
+            "name": "False northing",
+            "unit": "metre",
+            "value": 0
+          }
+        ]
+      },
+      "coordinate_system": {
+        "axis": [
+          {
+            "abbreviation": "E",
+            "direction": "east",
+            "name": "Easting",
+            "unit": "metre"
+          },
+          {
+            "abbreviation": "N",
+            "direction": "north",
+            "name": "Northing",
+            "unit": "metre"
+          }
+        ],
+        "subtype": "Cartesian"
+      },
+      "id": {
+        "authority": "EPSG",
+        "code": 32635
+      },
+      "name": "WGS 84 / UTM zone 35N",
+      "scope": "Navigation and medium accuracy spatial referencing.",
+      "type": "ProjectedCRS"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "via",
+      "href": "https://idovir.com/p/cmnlpavw901h7k27vp7suhcnw",
+      "type": "text/html",
+      "title": "Octagon project in IDOVIR"
+    }
+  ],
+  "assets": {
+    "building": {
+      "href": "./building.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "CityParquet, building objects",
+      "description": "One row per city object, the Building and its 13 BuildingParts. One geometry column per level of detail, with textures and materials.",
+      "file:size": 117482109,
+      "file:checksum": "12200af379bd83ac8b58c1b32b8b0f8554a72945e8504f1f3734cd4f5e43baef66e4",
+      "table:columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "description": "CityJSON city object id. Equals the item id in oktagon-3d."
+        },
+        {
+          "name": "feature_id",
+          "type": "string",
+          "description": "Id of the CityJSONFeature that holds the object."
+        },
+        {
+          "name": "object_type",
+          "type": "string",
+          "description": "CityGML 3.0 class of the object."
+        },
+        {
+          "name": "parents",
+          "type": "list<element: string>",
+          "description": "Ids of the parent objects."
+        },
+        {
+          "name": "children",
+          "type": "list<element: string>",
+          "description": "Ids of the child objects."
+        },
+        {
+          "name": "children_roles",
+          "type": "list<element: string>",
+          "description": "Roles of the child objects. Empty here."
+        },
+        {
+          "name": "address",
+          "type": "list<element: struct<street: string, house_number: string, po_box: string, zip_code: string, city: string, state: string, country: string, free_text: string, location: binary>>",
+          "description": "Address of the object. Empty here."
+        },
+        {
+          "name": "bbox",
+          "type": "struct<xmin: double, ymin: double, zmin: double, xmax: double, ymax: double, zmax: double>",
+          "description": "Bounding box of the object in EPSG:32635 with EGM2008 heights."
+        },
+        {
+          "name": "geometry_lod1_2",
+          "type": "binary",
+          "description": "WKB geometry of the extruded footprint block (CityJSON LOD 1.2)."
+        },
+        {
+          "name": "geometry_properties_lod1_2",
+          "type": "struct<type: string, surfaces: extension<arrow.json>, face_semantics: list<element: int32>, shells: list<element: list<element: int32>>>",
+          "description": "Geometry type and semantic surfaces for the extruded footprint block (CityJSON LOD 1.2)."
+        },
+        {
+          "name": "material_lod1_2",
+          "type": "map<string, list<element: int64> ('material_lod1_2')>",
+          "description": "Material index per face for the extruded footprint block (CityJSON LOD 1.2)."
+        },
+        {
+          "name": "texture_lod1_2",
+          "type": "map<string, list<element: list<element: struct<id: int64, uv: list<element: list<element: double>>>>> ('texture_lod1_2')>",
+          "description": "Texture index and UV per face for the extruded footprint block (CityJSON LOD 1.2)."
+        },
+        {
+          "name": "geometry_lod3_1",
+          "type": "binary",
+          "description": "WKB geometry of level of detail 2, about 5 percent of the triangles (CityJSON LOD 3.1)."
+        },
+        {
+          "name": "geometry_properties_lod3_1",
+          "type": "struct<type: string, surfaces: extension<arrow.json>, face_semantics: list<element: int32>, shells: list<element: list<element: int32>>>",
+          "description": "Geometry type and semantic surfaces for level of detail 2, about 5 percent of the triangles (CityJSON LOD 3.1)."
+        },
+        {
+          "name": "material_lod3_1",
+          "type": "map<string, list<element: int64> ('material_lod3_1')>",
+          "description": "Material index per face for level of detail 2, about 5 percent of the triangles (CityJSON LOD 3.1)."
+        },
+        {
+          "name": "texture_lod3_1",
+          "type": "map<string, list<element: list<element: struct<id: int64, uv: list<element: list<element: double>>>>> ('texture_lod3_1')>",
+          "description": "Texture index and UV per face for level of detail 2, about 5 percent of the triangles (CityJSON LOD 3.1)."
+        },
+        {
+          "name": "geometry_lod3_2",
+          "type": "binary",
+          "description": "WKB geometry of level of detail 1, about 25 percent of the triangles (CityJSON LOD 3.2)."
+        },
+        {
+          "name": "geometry_properties_lod3_2",
+          "type": "struct<type: string, surfaces: extension<arrow.json>, face_semantics: list<element: int32>, shells: list<element: list<element: int32>>>",
+          "description": "Geometry type and semantic surfaces for level of detail 1, about 25 percent of the triangles (CityJSON LOD 3.2)."
+        },
+        {
+          "name": "material_lod3_2",
+          "type": "map<string, list<element: int64> ('material_lod3_2')>",
+          "description": "Material index per face for level of detail 1, about 25 percent of the triangles (CityJSON LOD 3.2)."
+        },
+        {
+          "name": "texture_lod3_2",
+          "type": "map<string, list<element: list<element: struct<id: int64, uv: list<element: list<element: double>>>>> ('texture_lod3_2')>",
+          "description": "Texture index and UV per face for level of detail 1, about 25 percent of the triangles (CityJSON LOD 3.2)."
+        },
+        {
+          "name": "geometry_lod3_3",
+          "type": "binary",
+          "description": "WKB geometry of level of detail 0, the full mesh (CityJSON LOD 3.3)."
+        },
+        {
+          "name": "geometry_properties_lod3_3",
+          "type": "struct<type: string, surfaces: extension<arrow.json>, face_semantics: list<element: int32>, shells: list<element: list<element: int32>>>",
+          "description": "Geometry type and semantic surfaces for level of detail 0, the full mesh (CityJSON LOD 3.3)."
+        },
+        {
+          "name": "material_lod3_3",
+          "type": "map<string, list<element: int64> ('material_lod3_3')>",
+          "description": "Material index per face for level of detail 0, the full mesh (CityJSON LOD 3.3)."
+        },
+        {
+          "name": "texture_lod3_3",
+          "type": "map<string, list<element: list<element: struct<id: int64, uv: list<element: list<element: double>>>>> ('texture_lod3_3')>",
+          "description": "Texture index and UV per face for level of detail 0, the full mesh (CityJSON LOD 3.3)."
+        },
+        {
+          "name": "implicit_geometry",
+          "type": "struct<id: int64, point: binary, transformationMatrix: list<element: double>>",
+          "description": "Implicit geometry. Empty here."
+        },
+        {
+          "name": "other",
+          "type": "extension<arrow.json>",
+          "description": "CityJSON members with no column of their own, as JSON."
+        },
+        {
+          "name": "argumentation",
+          "type": "string",
+          "description": "The authors' argument for the part, from IDOVIR."
+        },
+        {
+          "name": "height_reference",
+          "type": "string",
+          "description": "The vertical datum of the coordinates, as text. No format field states it."
+        },
+        {
+          "name": "idovir_kind",
+          "type": "string",
+          "description": "IDOVIR kind."
+        },
+        {
+          "name": "idovir_media_id",
+          "type": "string",
+          "description": "IDOVIR media id of the model file."
+        },
+        {
+          "name": "idovir_node_id",
+          "type": "string",
+          "description": "IDOVIR node id of the part. Null for a model that no node shows."
+        },
+        {
+          "name": "idovir_parent_node_id",
+          "type": "string",
+          "description": "IDOVIR id of the parent node."
+        },
+        {
+          "name": "idovir_project_id",
+          "type": "string",
+          "description": "IDOVIR project id."
+        },
+        {
+          "name": "idovir_resource_id",
+          "type": "string",
+          "description": "IDOVIR resource id of the model. Joins to resources.resource_id."
+        },
+        {
+          "name": "idovir_resource_ref",
+          "type": "int64",
+          "description": "Reference number of the model resource in the IDOVIR project."
+        },
+        {
+          "name": "idovir_variant_id",
+          "type": "string",
+          "description": "IDOVIR variant id."
+        },
+        {
+          "name": "idovir_work_state_id",
+          "type": "string",
+          "description": "IDOVIR work state id. Joins to components.work_state_id."
+        },
+        {
+          "name": "rating_coloring",
+          "type": "int64",
+          "description": "IDOVIR plausibility rating, coloring."
+        },
+        {
+          "name": "rating_coloring_label",
+          "type": "string",
+          "description": "IDOVIR plausibility rating, coloring label."
+        },
+        {
+          "name": "rating_geometry",
+          "type": "int64",
+          "description": "IDOVIR plausibility rating, geometry."
+        },
+        {
+          "name": "rating_geometry_label",
+          "type": "string",
+          "description": "IDOVIR plausibility rating, geometry label."
+        },
+        {
+          "name": "rating_surface",
+          "type": "int64",
+          "description": "IDOVIR plausibility rating, surface."
+        },
+        {
+          "name": "rating_surface_label",
+          "type": "string",
+          "description": "IDOVIR plausibility rating, surface label."
+        },
+        {
+          "name": "source",
+          "type": "string",
+          "description": "Where the object comes from."
+        },
+        {
+          "name": "source_model_url",
+          "type": "string",
+          "description": "URL of the GLB in the IDOVIR bucket."
+        },
+        {
+          "name": "source_original_url",
+          "type": "string",
+          "description": "URL of the original upload in the IDOVIR bucket."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "description": "Title of the model."
+        },
+        {
+          "name": "variant_name",
+          "type": "string",
+          "description": "IDOVIR variant name."
+        },
+        {
+          "name": "work_state_name",
+          "type": "string",
+          "description": "IDOVIR work state name."
+        }
+      ]
+    },
+    "generics": {
+      "href": "./generics.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "CityParquet, generic objects",
+      "description": "The earlier bull frieze upload, which has no place in the building hierarchy.",
+      "file:size": 8503091,
+      "file:checksum": "1220523f3aebaff4f5e8e97ad5e533a404ced725572fe7f0a5fc2791bd3f75553330",
+      "table:columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "description": "CityJSON city object id. Equals the item id in oktagon-3d."
+        },
+        {
+          "name": "feature_id",
+          "type": "string",
+          "description": "Id of the CityJSONFeature that holds the object."
+        },
+        {
+          "name": "object_type",
+          "type": "string",
+          "description": "CityGML 3.0 class of the object."
+        },
+        {
+          "name": "parents",
+          "type": "list<element: string>",
+          "description": "Ids of the parent objects."
+        },
+        {
+          "name": "children",
+          "type": "list<element: string>",
+          "description": "Ids of the child objects."
+        },
+        {
+          "name": "children_roles",
+          "type": "list<element: string>",
+          "description": "Roles of the child objects. Empty here."
+        },
+        {
+          "name": "address",
+          "type": "list<element: struct<street: string, house_number: string, po_box: string, zip_code: string, city: string, state: string, country: string, free_text: string, location: binary>>",
+          "description": "Address of the object. Empty here."
+        },
+        {
+          "name": "bbox",
+          "type": "struct<xmin: double, ymin: double, zmin: double, xmax: double, ymax: double, zmax: double>",
+          "description": "Bounding box of the object in EPSG:32635 with EGM2008 heights."
+        },
+        {
+          "name": "geometry_lod1_2",
+          "type": "binary",
+          "description": "WKB geometry of the extruded footprint block (CityJSON LOD 1.2)."
+        },
+        {
+          "name": "geometry_properties_lod1_2",
+          "type": "struct<type: string, surfaces: extension<arrow.json>, face_semantics: list<element: int32>, shells: list<element: list<element: int32>>>",
+          "description": "Geometry type and semantic surfaces for the extruded footprint block (CityJSON LOD 1.2)."
+        },
+        {
+          "name": "material_lod1_2",
+          "type": "map<string, list<element: int64> ('material_lod1_2')>",
+          "description": "Material index per face for the extruded footprint block (CityJSON LOD 1.2)."
+        },
+        {
+          "name": "texture_lod1_2",
+          "type": "map<string, list<element: list<element: struct<id: int64, uv: list<element: list<element: double>>>>> ('texture_lod1_2')>",
+          "description": "Texture index and UV per face for the extruded footprint block (CityJSON LOD 1.2)."
+        },
+        {
+          "name": "geometry_lod3_1",
+          "type": "binary",
+          "description": "WKB geometry of level of detail 2, about 5 percent of the triangles (CityJSON LOD 3.1)."
+        },
+        {
+          "name": "geometry_properties_lod3_1",
+          "type": "struct<type: string, surfaces: extension<arrow.json>, face_semantics: list<element: int32>, shells: list<element: list<element: int32>>>",
+          "description": "Geometry type and semantic surfaces for level of detail 2, about 5 percent of the triangles (CityJSON LOD 3.1)."
+        },
+        {
+          "name": "material_lod3_1",
+          "type": "map<string, list<element: int64> ('material_lod3_1')>",
+          "description": "Material index per face for level of detail 2, about 5 percent of the triangles (CityJSON LOD 3.1)."
+        },
+        {
+          "name": "texture_lod3_1",
+          "type": "map<string, list<element: list<element: struct<id: int64, uv: list<element: list<element: double>>>>> ('texture_lod3_1')>",
+          "description": "Texture index and UV per face for level of detail 2, about 5 percent of the triangles (CityJSON LOD 3.1)."
+        },
+        {
+          "name": "geometry_lod3_2",
+          "type": "binary",
+          "description": "WKB geometry of level of detail 1, about 25 percent of the triangles (CityJSON LOD 3.2)."
+        },
+        {
+          "name": "geometry_properties_lod3_2",
+          "type": "struct<type: string, surfaces: extension<arrow.json>, face_semantics: list<element: int32>, shells: list<element: list<element: int32>>>",
+          "description": "Geometry type and semantic surfaces for level of detail 1, about 25 percent of the triangles (CityJSON LOD 3.2)."
+        },
+        {
+          "name": "material_lod3_2",
+          "type": "map<string, list<element: int64> ('material_lod3_2')>",
+          "description": "Material index per face for level of detail 1, about 25 percent of the triangles (CityJSON LOD 3.2)."
+        },
+        {
+          "name": "texture_lod3_2",
+          "type": "map<string, list<element: list<element: struct<id: int64, uv: list<element: list<element: double>>>>> ('texture_lod3_2')>",
+          "description": "Texture index and UV per face for level of detail 1, about 25 percent of the triangles (CityJSON LOD 3.2)."
+        },
+        {
+          "name": "geometry_lod3_3",
+          "type": "binary",
+          "description": "WKB geometry of level of detail 0, the full mesh (CityJSON LOD 3.3)."
+        },
+        {
+          "name": "geometry_properties_lod3_3",
+          "type": "struct<type: string, surfaces: extension<arrow.json>, face_semantics: list<element: int32>, shells: list<element: list<element: int32>>>",
+          "description": "Geometry type and semantic surfaces for level of detail 0, the full mesh (CityJSON LOD 3.3)."
+        },
+        {
+          "name": "material_lod3_3",
+          "type": "map<string, list<element: int64> ('material_lod3_3')>",
+          "description": "Material index per face for level of detail 0, the full mesh (CityJSON LOD 3.3)."
+        },
+        {
+          "name": "texture_lod3_3",
+          "type": "map<string, list<element: list<element: struct<id: int64, uv: list<element: list<element: double>>>>> ('texture_lod3_3')>",
+          "description": "Texture index and UV per face for level of detail 0, the full mesh (CityJSON LOD 3.3)."
+        },
+        {
+          "name": "implicit_geometry",
+          "type": "struct<id: int64, point: binary, transformationMatrix: list<element: double>>",
+          "description": "Implicit geometry. Empty here."
+        },
+        {
+          "name": "other",
+          "type": "extension<arrow.json>",
+          "description": "CityJSON members with no column of their own, as JSON."
+        },
+        {
+          "name": "argumentation",
+          "type": "string",
+          "description": "The authors' argument for the part, from IDOVIR."
+        },
+        {
+          "name": "height_reference",
+          "type": "string",
+          "description": "The vertical datum of the coordinates, as text. No format field states it."
+        },
+        {
+          "name": "idovir_kind",
+          "type": "string",
+          "description": "IDOVIR kind."
+        },
+        {
+          "name": "idovir_media_id",
+          "type": "string",
+          "description": "IDOVIR media id of the model file."
+        },
+        {
+          "name": "idovir_node_id",
+          "type": "string",
+          "description": "IDOVIR node id of the part. Null for a model that no node shows."
+        },
+        {
+          "name": "idovir_parent_node_id",
+          "type": "string",
+          "description": "IDOVIR id of the parent node."
+        },
+        {
+          "name": "idovir_project_id",
+          "type": "string",
+          "description": "IDOVIR project id."
+        },
+        {
+          "name": "idovir_resource_id",
+          "type": "string",
+          "description": "IDOVIR resource id of the model. Joins to resources.resource_id."
+        },
+        {
+          "name": "idovir_resource_ref",
+          "type": "int64",
+          "description": "Reference number of the model resource in the IDOVIR project."
+        },
+        {
+          "name": "idovir_variant_id",
+          "type": "string",
+          "description": "IDOVIR variant id."
+        },
+        {
+          "name": "idovir_work_state_id",
+          "type": "string",
+          "description": "IDOVIR work state id. Joins to components.work_state_id."
+        },
+        {
+          "name": "rating_coloring",
+          "type": "int64",
+          "description": "IDOVIR plausibility rating, coloring."
+        },
+        {
+          "name": "rating_coloring_label",
+          "type": "string",
+          "description": "IDOVIR plausibility rating, coloring label."
+        },
+        {
+          "name": "rating_geometry",
+          "type": "int64",
+          "description": "IDOVIR plausibility rating, geometry."
+        },
+        {
+          "name": "rating_geometry_label",
+          "type": "string",
+          "description": "IDOVIR plausibility rating, geometry label."
+        },
+        {
+          "name": "rating_surface",
+          "type": "int64",
+          "description": "IDOVIR plausibility rating, surface."
+        },
+        {
+          "name": "rating_surface_label",
+          "type": "string",
+          "description": "IDOVIR plausibility rating, surface label."
+        },
+        {
+          "name": "source",
+          "type": "string",
+          "description": "Where the object comes from."
+        },
+        {
+          "name": "source_model_url",
+          "type": "string",
+          "description": "URL of the GLB in the IDOVIR bucket."
+        },
+        {
+          "name": "source_original_url",
+          "type": "string",
+          "description": "URL of the original upload in the IDOVIR bucket."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "description": "Title of the model."
+        },
+        {
+          "name": "variant_name",
+          "type": "string",
+          "description": "IDOVIR variant name."
+        },
+        {
+          "name": "work_state_name",
+          "type": "string",
+          "description": "IDOVIR work state name."
+        }
+      ]
+    },
+    "materials": {
+      "href": "./materials.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "metadata"
+      ],
+      "title": "CityParquet, materials",
+      "description": "The material table that the object files refer to.",
+      "file:size": 1656,
+      "file:checksum": "1220a1ea7a45774e98967e9be5ba6a0faad62c67c1e7b8827d40cf36bf5a969db324"
+    },
+    "textures": {
+      "href": "./textures.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "metadata"
+      ],
+      "title": "CityParquet, textures",
+      "description": "The texture table that the object files refer to. The JPEG files are in ../cityjson-appearance/.",
+      "file:size": 1338,
+      "file:checksum": "12209dd4d2ea4c4e658a6be1b4de50db2a0b1b65f25da201640f6cfa2c09ae3282f4"
+    }
+  },
+  "collection": "oktagon-3d"
+}

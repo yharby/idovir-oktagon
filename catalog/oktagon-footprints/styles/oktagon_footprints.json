@@ -1,0 +1,51 @@
+{
+  "version": 8,
+  "name": "Oktagon footprints by kind",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "../oktagon_footprints.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "building",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "oktagon_footprints",
+      "filter": [
+        "==",
+        [
+          "get",
+          "kind"
+        ],
+        "building"
+      ],
+      "paint": {
+        "fill-color": "#d9d0c1",
+        "fill-opacity": 0.6
+      }
+    },
+    {
+      "id": "components",
+      "type": "line",
+      "source": "data",
+      "source-layer": "oktagon_footprints",
+      "filter": [
+        "!=",
+        [
+          "get",
+          "kind"
+        ],
+        "building"
+      ],
+      "paint": {
+        "line-color": "#8c3b2a",
+        "line-width": 1.5
+      }
+    }
+  ],
+  "metadata": {
+    "description": "The whole building as a fill. Each component and the earlier upload as an outline."
+  }
+}

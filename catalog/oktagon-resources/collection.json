@@ -1,0 +1,310 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+  ],
+  "id": "oktagon-resources",
+  "title": "Octagon of Ephesus, IDOVIR resources",
+  "description": "One row for each resource in the IDOVIR project: photos, drawings, publications, renders, and models, with links to the files IDOVIR serves and the work states that cite them.",
+  "license": "other",
+  "keywords": [
+    "paradata",
+    "reconstruction",
+    "ephesus",
+    "idovir",
+    "tabular"
+  ],
+  "providers": [
+    {
+      "name": "7reasons GmbH",
+      "description": "3D artists named as authors of the models in IDOVIR.",
+      "url": "https://www.7reasons.net/",
+      "roles": [
+        "producer"
+      ]
+    },
+    {
+      "name": "IDOVIR",
+      "description": "Infrastructure for Documentation of Virtual Reconstructions. It stores the paradata and converts each upload to GLB.",
+      "url": "https://idovir.com/",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "Portolan 3D proof of concept",
+      "description": "Converted the IDOVIR models to the candidate cloud-native 3D formats.",
+      "url": "https://github.com/yharby/idovir-oktagon",
+      "roles": [
+        "processor",
+        "host"
+      ]
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          27.34139625,
+          37.93868431,
+          27.34152679,
+          37.9387877
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-04-25T09:23:46.068Z",
+          "2026-06-09T10:25:10.249Z"
+        ]
+      ]
+    }
+  },
+  "table:columns": [
+    {
+      "name": "resource_id",
+      "type": "string",
+      "description": "IDOVIR resource id. Joins to components.model_resource_id."
+    },
+    {
+      "name": "ref_number",
+      "type": "int64",
+      "description": "Reference number of the resource inside the IDOVIR project."
+    },
+    {
+      "name": "title_en",
+      "type": "string",
+      "description": "Title in English."
+    },
+    {
+      "name": "title_de",
+      "type": "string",
+      "description": "Title in German."
+    },
+    {
+      "name": "description_en",
+      "type": "string",
+      "description": "Description in English."
+    },
+    {
+      "name": "description_de",
+      "type": "null",
+      "description": "Description in German."
+    },
+    {
+      "name": "edtf_date",
+      "type": "string",
+      "description": "Date of the resource in EDTF, as IDOVIR stores it."
+    },
+    {
+      "name": "min_date",
+      "type": "string",
+      "description": "Earliest instant of edtf_date."
+    },
+    {
+      "name": "max_date",
+      "type": "string",
+      "description": "Latest instant of edtf_date."
+    },
+    {
+      "name": "archive",
+      "type": "string",
+      "description": "Archive that holds the original, when given."
+    },
+    {
+      "name": "url",
+      "type": "string",
+      "description": "External page for the resource, when given."
+    },
+    {
+      "name": "doi",
+      "type": "null",
+      "description": "DOI of the resource, when given."
+    },
+    {
+      "name": "signature",
+      "type": "string",
+      "description": "Archive signature or shelf mark, when given."
+    },
+    {
+      "name": "copyright",
+      "type": "string",
+      "description": "Copyright holder as recorded in IDOVIR."
+    },
+    {
+      "name": "publication",
+      "type": "string",
+      "description": "Bibliographic reference of the publication that holds the resource, when given."
+    },
+    {
+      "name": "license",
+      "type": "string",
+      "description": "License code as recorded in IDOVIR. Null for most resources."
+    },
+    {
+      "name": "notes",
+      "type": "null",
+      "description": "Free-text notes from the authors."
+    },
+    {
+      "name": "source_type",
+      "type": "string",
+      "description": "IDOVIR source type, for example photograph or surveyDrawing."
+    },
+    {
+      "name": "source_category",
+      "type": "string",
+      "description": "IDOVIR source category."
+    },
+    {
+      "name": "source_terms",
+      "type": "list<element: string>",
+      "description": "IDOVIR terminology terms assigned to the resource."
+    },
+    {
+      "name": "tags",
+      "type": "list<element: string>",
+      "description": "IDOVIR tags, for example source or image."
+    },
+    {
+      "name": "authors",
+      "type": "list<element: string>",
+      "description": "Names of the authors."
+    },
+    {
+      "name": "is_public",
+      "type": "bool",
+      "description": "IDOVIR public flag. True for every row, because the anonymous API returns only public resources."
+    },
+    {
+      "name": "legal_clearance",
+      "type": "bool",
+      "description": "IDOVIR legal clearance flag."
+    },
+    {
+      "name": "file_available",
+      "type": "bool",
+      "description": "False when IDOVIR replaces the file with a legal-clearance placeholder."
+    },
+    {
+      "name": "mime_type",
+      "type": "string",
+      "description": "Media type of the stored file."
+    },
+    {
+      "name": "byte_size",
+      "type": "int64",
+      "description": "Size of the original upload in bytes."
+    },
+    {
+      "name": "width",
+      "type": "int64",
+      "description": "Width of the stored image in pixels, for images."
+    },
+    {
+      "name": "height",
+      "type": "int64",
+      "description": "Height of the stored image in pixels, for images."
+    },
+    {
+      "name": "web_url",
+      "type": "string",
+      "description": "URL of the web version of the file in the IDOVIR bucket. Null when the file is not available."
+    },
+    {
+      "name": "original_url",
+      "type": "string",
+      "description": "URL of the original upload in the IDOVIR bucket. Null when the file is not available."
+    },
+    {
+      "name": "thumbnail_url",
+      "type": "string",
+      "description": "URL of the large thumbnail in the IDOVIR bucket."
+    },
+    {
+      "name": "glb_url",
+      "type": "string",
+      "description": "URL of the GLB that IDOVIR converted, for model resources."
+    },
+    {
+      "name": "model_original_format",
+      "type": "string",
+      "description": "Format of the uploaded model, for example obj."
+    },
+    {
+      "name": "part_id",
+      "type": "string",
+      "description": "The model item id in collection oktagon-3d, for model resources."
+    },
+    {
+      "name": "used_in",
+      "type": "list<element: struct<node_id: string, variant_id: string, work_state_id: string, is_source: bool, analogy_type: string, state_of_preservation: string, level_of_detail: string, chronological_position: string, type_of_representation: string, position_within_representation: string>>",
+      "description": "The work states that use the resource, with the IDOVIR evidence fields (analogy type, state of preservation, level of detail, chronological position)."
+    },
+    {
+      "name": "created_at",
+      "type": "string",
+      "description": "Date the resource was added to IDOVIR, ISO 8601."
+    },
+    {
+      "name": "updated_at",
+      "type": "string",
+      "description": "Date the resource record last changed in IDOVIR, ISO 8601."
+    }
+  ],
+  "table:row_count": 59,
+  "assets": {
+    "data": {
+      "href": "./resources.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ],
+      "title": "Octagon of Ephesus, IDOVIR resources (Parquet)",
+      "description": "One row for each resource in the IDOVIR project: photos, drawings, publications, renders, and models, with links to the files IDOVIR serves and the work states that cite them.",
+      "file:size": 26522,
+      "file:checksum": "1220d4b6234a1c9546bd3424362c3e5cb3ef44966ece31262b4fc6d9fc91c84544ce"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "via",
+      "href": "https://idovir.com/p/cmnlpavw901h7k27vp7suhcnw",
+      "type": "text/html",
+      "title": "Octagon project in IDOVIR"
+    },
+    {
+      "rel": "license",
+      "href": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "type": "text/html",
+      "title": "Copyright Not Evaluated. IDOVIR shows no license for these models."
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Guidance for AI agents"
+    }
+  ],
+  "updated": "2026-12-15T14:23:47Z"
+}

@@ -1,0 +1,242 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cornice",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          27.34144417,
+          37.93876959
+        ],
+        [
+          27.34147971,
+          37.93876952
+        ],
+        [
+          27.34150479,
+          37.93874957
+        ],
+        [
+          27.34150472,
+          37.93872142
+        ],
+        [
+          27.34147954,
+          37.93870155
+        ],
+        [
+          27.34144398,
+          37.93870161
+        ],
+        [
+          27.3414189,
+          37.93872157
+        ],
+        [
+          27.34141899,
+          37.93874971
+        ],
+        [
+          27.34144417,
+          37.93876959
+        ]
+      ],
+      [
+        [
+          27.34142671,
+          37.93872411
+        ],
+        [
+          27.34144723,
+          37.93870779
+        ],
+        [
+          27.34147632,
+          37.93870774
+        ],
+        [
+          27.34149694,
+          37.93872399
+        ],
+        [
+          27.341497,
+          37.93874703
+        ],
+        [
+          27.34147648,
+          37.93876336
+        ],
+        [
+          27.34144739,
+          37.9387634
+        ],
+        [
+          27.34142677,
+          37.93874715
+        ],
+        [
+          27.34142671,
+          37.93872411
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    27.3414189,
+    37.93870156,
+    63.124,
+    27.3415048,
+    37.93876958,
+    64.314
+  ],
+  "properties": {
+    "title": "7R Cornice",
+    "description": "Based on the existing remains  of the octagon in its early phase",
+    "datetime": "2026-04-25T09:58:30.182Z",
+    "created": "2026-04-25T09:23:46.314Z",
+    "updated": "2026-04-25T09:31:16.565Z",
+    "proj:code": "EPSG:32635",
+    "idovir:kind": "component",
+    "idovir:node_id": "cmoe61xtv02sczfd5rv54izwb",
+    "idovir:variant_id": "cmoe62kg702sezfd5lnux3nvu",
+    "idovir:work_state_id": "cmoe62kh302sfzfd5trb4o7qe",
+    "idovir:resource_id": "cmoe4twju02krzfd5ag3p55wr",
+    "idovir:ref_number": 38,
+    "idovir:original_format": "obj",
+    "idovir:plausibility": {
+      "geometry": {
+        "value": 4,
+        "label": "Very good / completely handed-down"
+      },
+      "surface": {
+        "value": 2,
+        "label": "Some handed-down"
+      },
+      "coloring": {
+        "value": 2,
+        "label": "Some handed-down"
+      }
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "via",
+      "href": "https://idovir.com/p/cmnlpavw901h7k27vp7suhcnw",
+      "type": "text/html",
+      "title": "Octagon project in IDOVIR"
+    }
+  ],
+  "assets": {
+    "lod0": {
+      "href": "./cornice_lod0.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "data"
+      ],
+      "title": "GLB, level of detail 0",
+      "description": "Level of detail 0, full mesh (768 triangles). Draco-compressed, Y-up, metres, origin at the anchor in tools/placement.json.",
+      "file:size": 255384,
+      "file:checksum": "122075208611dec88ef0cd47b37b08bd32365216cc3e2ccca74981ff30009c95ecaa"
+    },
+    "lod1": {
+      "href": "./cornice_lod1.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "data"
+      ],
+      "title": "GLB, level of detail 1",
+      "description": "Level of detail 1, about 25 percent of the triangles (768 triangles). Draco-compressed, Y-up, metres, origin at the anchor in tools/placement.json.",
+      "file:size": 86192,
+      "file:checksum": "12200cd96771df1db963ee79b27fcd2c0df13f951a0ab2e561a30fd35645762e9559"
+    },
+    "lod2": {
+      "href": "./cornice_lod2.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "data",
+        "visual"
+      ],
+      "title": "GLB, level of detail 2",
+      "description": "Level of detail 2, about 5 percent of the triangles (768 triangles). Draco-compressed, Y-up, metres, origin at the anchor in tools/placement.json.",
+      "file:size": 12380,
+      "file:checksum": "1220e264429e29dbdbabd546c49d8d459b338560cb551cd5d0ba1aaeed3014f08382"
+    },
+    "thumbnail": {
+      "href": "./thumbnail.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "title": "Thumbnail",
+      "description": "Workbench render of level of detail 1.",
+      "file:size": 36062,
+      "file:checksum": "1220087cb8e60ea6505a0d9a7552ec7b85b32f0e7e05093d481969497912afa71bdc"
+    },
+    "source-glb": {
+      "href": "https://bucket.idovir.com/GFixhHQOAYWBI8Jv/Oct_Cornice.glb",
+      "type": "model/gltf-binary",
+      "roles": [
+        "source"
+      ],
+      "title": "GLB from IDOVIR",
+      "description": "The GLB that IDOVIR converted from the upload. Its textures are separate files beside it.",
+      "file:size": 16072,
+      "file:checksum": "1220721ade55ef373f9de1094c51fb4bc1dfaf456f4d3f5c1e3cb44b0c65898f80ea"
+    },
+    "source-upload": {
+      "href": "https://bucket.idovir.com/GFixhHQOAYWBI8Jv/Oct_Cornice.zip",
+      "type": "application/zip",
+      "roles": [
+        "source"
+      ],
+      "title": "Original upload",
+      "description": "The file the authors uploaded to IDOVIR (obj with textures, zipped).",
+      "file:size": 2484042,
+      "file:checksum": "122055d649a7d49f9728b91ccb099a9c85d5641701607acd901f2f7290cb977b927c"
+    },
+    "idovir-render": {
+      "href": "https://bucket.idovir.com/GFixhHQOAYWBI8Jv/web_render.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "overview"
+      ],
+      "title": "IDOVIR render",
+      "description": "The render that IDOVIR shows for this model.",
+      "file:size": 45052,
+      "file:checksum": "1220002b03079d3c8a6871d0e2e1485972454476b80f1e6c86595c8d8a019d538f43"
+    },
+    "evidence-3": {
+      "href": "https://bucket.idovir.com/npWyWS7a3I69rFG2/web_D0-rkr-387-3168-002.pdf",
+      "type": "application/pdf",
+      "roles": [
+        "metadata"
+      ],
+      "title": "Evidence 3, drawnReconstruction",
+      "description": "A source that the reconstruction cites (drawnReconstruction). Stored in IDOVIR.",
+      "file:size": 1538985,
+      "file:checksum": "12200f7a5194e911bb82e3cb207551b73055c05f6db5c148271431b404e35cd98a4b"
+    }
+  },
+  "collection": "oktagon-3d"
+}
