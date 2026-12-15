@@ -3,8 +3,12 @@
 # Everything under publish_dir is synced 1:1 to write_prefix. Data files are
 # never placed under publish_dir, so they cannot be published by accident.
 #
-# TODO(setup): replace the three sentinel values below. tools/publish.py
-# refuses to upload while any of them is unchanged.
+# This catalog is not hosted. The 3D models in IDOVIR carry no license, so
+# the sentinel values below stay until the rights holders agree to a license.
+# tools/publish.py refuses to upload while any sentinel is unchanged.
+#
+# The derived data files sit inside publish_dir and git ignores them. When
+# hosting starts, tools/publish.py uploads them with the metadata.
 
 # The S3 URI uploads are written to. Copy it from your storage provider.
 write_prefix: s3://EXAMPLE-BUCKET/EXAMPLE-PREFIX

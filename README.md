@@ -1,97 +1,103 @@
-# Portolan Catalog Template
+# idovir-oktagon
 
-A starting point for a [Portolan](https://www.portolan-sdi.org/) catalog whose
-metadata lives in git. Click **Use this template**, work through
-[SETUP.md](SETUP.md), and you have a repository whose CI validates every change
-before it publishes.
+A git-backed [Portolan](https://www.portolan-sdi.org/) catalog of one
+[IDOVIR](https://idovir.com/) project, the
+[Octagon in Ephesus](https://idovir.com/p/cmnlpavw901h7k27vp7suhcnw). It is a
+proof of concept for 3D data in the
+[Portolan specification](https://github.com/portolan-sdi/portolan-spec).
 
-**`catalog/` is the published catalog.** Everything in it is published.
-Everything outside it never is. That boundary is the whole publish contract,
-and `tools/publish.py` has no flag or config key that widens it.
+IDOVIR (Infrastructure for Documentation of Virtual Reconstructions) stores
+3D reconstructions of historic buildings with their paradata: the sources, the
+argument for each part, and a plausibility rating. This repository takes one
+project from the public IDOVIR API and writes it as a Portolan catalog. It
+writes the models in each candidate cloud-native 3D format, so the formats can
+be compared on the same data.
 
-## Three kinds of file
+## What the catalog holds
 
-| Kind | Where | Example |
-|---|---|---|
-| Tracked and published | inside `catalog/` | STAC JSON, `README.md`, `AGENTS.md`, thumbnails, logos |
-| Tracked, never published | outside `catalog/` | `tools/`, `tests/`, `docs/`, this README, `catalog.publish.yaml` |
-| Neither | gitignored | GeoParquet, COGs, PMTiles, credentials |
-
-The data lives in object storage next to the published metadata. The
-repository references it by URL and never stores it.
-
-## Layout
-
-| Path | What it is |
+| Collection | Content |
 |---|---|
-| `catalog/` | The published tree, synced 1:1 to object storage |
-| `catalog.publish.yaml` | Where it publishes, and under what public URL |
-| `tools/publish.py` | The sync. Dry run by default |
-| `tools/upload_data.py` | The data upload. Dry run by default |
-| `tests/` | The gates CI runs on every pull request |
-| `docs/conformance.md` | Any validator finding this catalog accepts, and why |
-| `SETUP.md` | The checklist. Delete it when you are done |
+| `oktagon-3d` | 15 models: the whole building, 13 components, and one earlier upload. Each model has three GLB levels of detail. The collection also holds 3D Tiles 1.1, CityJSON 2.0, CityJSONSeq, FlatCityBuf, a 3D GeoParquet mesh, and a COPC sample. A 16th item describes the CityParquet package |
+| `oktagon-footprints` | The 2D footprint of each model, in GeoParquet and PMTiles |
+| `oktagon-components` | One row per IDOVIR work state, with the argument, the source count, and the ratings |
+| `oktagon-resources` | One row per IDOVIR resource, with links to the files in the IDOVIR bucket |
 
-## Publish
+`docs/format-comparison.md` compares the formats and lists what the Portolan
+specification needs to add for 3D.
+
+## The data is not in git
+
+The 3D models in IDOVIR carry no license. This repository holds the metadata,
+the documentation, and the tools. It does not hold the models, the derived
+files, or the renders. `.gitignore` keeps them out, and the catalog is not
+hosted. Build the data locally with the steps below.
+
+## Build
+
+You need [uv](https://docs.astral.sh/uv/), Node.js 22 or newer, and
+[Blender](https://www.blender.org/) (tested with 5.3.1). The format tools also use
+`fcb` (`cargo install fcb_cli`), `cjval` (`cargo install cjval --features build-binary`),
+the DuckDB CLI with the `cityjson` community extension, GDAL, PDAL, and tippecanoe.
+Each tool says what it needs at the top.
 
 ```bash
-python3 tools/publish.py            # dry run: what would change
-python3 tools/publish.py --confirm  # upload; needs AWS credentials
+uv run tools/fetch_idovir.py      # IDOVIR API and files into sources/ (about 225 MB)
+uv run tools/build_parts.py       # the 15 models into staging/parts.json
+bash tools/build_lods.sh          # three GLB levels of detail per model
+bash tools/build_thumbnails.sh    # PNG thumbnails of the models
+uv run tools/build_paradata.py    # the two Parquet tables
+uv run tools/build_3dtiles.py     # 3D Tiles 1.1
+uv run tools/build_cityjson.py    # CityJSON, CityJSONSeq, FlatCityBuf, CityParquet
+uv run tools/build_geoparquet.py  # 3D GeoParquet, footprints, PMTiles, COPC sample
+uv run tools/build_footprint_thumbnail.py  # PNG thumbnail of the footprints
+uv run tools/build_stac.py        # STAC JSON, README.md, and AGENTS.md
 ```
 
-It never deletes. Removing a file from `catalog/` does not unpublish it, so
-delete the object yourself if that is what you meant.
+`bash tools/build_all.sh` runs every step after the fetch, in this order.
 
-## Upload the data
+`tools/viewer/index.html` opens the 3D Tiles tileset in CesiumJS. Serve the
+repository root over HTTP and open the viewer page.
 
-The data is too large for git, so it lives outside `catalog/`.
-`tools/upload_data.py` carries it to the same bucket prefix. Set `data_dir` in
-`catalog.publish.yaml` to the directory that holds it.
+## Placement
 
-```bash
-python3 tools/upload_data.py            # dry run: what would change
-python3 tools/upload_data.py --confirm  # upload; needs AWS credentials
-```
-
-Both scripts share one set of rules. `upload_data.py` imports the sentinel
-guard, the content types, the change detection, and the upload pool from
-`publish.py`. It changes one thing, the directory it walks. Only the suffixes
-in its allow-list upload, so staged scratch files stay out of the bucket.
+IDOVIR stores the models in a local frame with no georeference. The build
+places them at one anchor on the Curetes Street. `tools/placement.json` holds
+the anchor, the ground height from the Copernicus GLO-30 DSM, the UTM 35N
+coordinates, and the axis convention. IDOVIR records no heading, so the build
+uses heading 0. The positions are approximate to a few metres.
 
 ## Test
 
 ```bash
-python3 tests/run_all.py
+uv venv --python 3.13 .venv
+uv pip install --python .venv 'rashid>=0.5.2,<0.6.0'
+npm install --global stac-node-validator@2.0.0
+PATH="$PWD/.venv/bin:$PATH" python3 tests/run_all.py
 ```
 
 | Gate | What it checks |
 |---|---|
-| `test_setup.py` | Template placeholders are all edited, or all untouched |
 | `test_links.py` | Every relative link and asset href resolves |
 | `test_publish.py` | Nothing outside `catalog/` can be uploaded |
 | `test_upload_data.py` | Only staged files with an allowed suffix upload |
 | `test_stac_valid.py` | Valid STAC 1.1.0 and declared extensions, via `stac-node-validator` |
 | `test_conformance.py` | Portolan conformance, via `rashid` |
 
-Both validator gates fail when their tools are absent. CI installs both.
-For local runs, install them first (Node.js 22.12.0 or newer is required):
+CI runs the same gates with `CI_LIGHT=1`, which skips the data files that git
+does not hold.
 
-```bash
-python -m pip install 'rashid>=0.5.2,<0.6.0'
-npm install --global stac-node-validator@2.0.0
-```
+## Credits
 
-## What this template does not decide
+The 3D models are by 7reasons GmbH (M. Klein, N. Luznik Jancsary, and Juan
+Torrejon), as IDOVIR records. The source evaluation is by Martin Steskal and
+Gudrun Syhler-Aydin (OEAI/OEAW), as IDOVIR spells the names. The German
+Research Foundation (DFG) funds IDOVIR.
 
-How a published catalog points back at the repository that maintains it. Three
-encodings are in use across real catalogs and none is standardized, so this
-template ships none of them rather than freezing one in by default. The
-tradeoffs are in
-[portolan-spec#145](https://github.com/portolan-sdi/portolan-spec/issues/145)
-and in the
-[git-backed catalogs guidance](https://github.com/portolan-sdi/portolan-spec/blob/main/specs/best-practices/git-backed-catalogs.md).
+This repository started from the
+[Portolan catalog template](https://github.com/portolan-sdi/portolan-catalog-template).
 
 ## License
 
-Apache-2.0, covering the tooling in this repository. The data you catalog
-carries its own license, which belongs in `catalog/README.md`.
+Apache-2.0 covers the tools and the metadata that this repository writes. The
+models and the sources keep the rights of their authors. See
+`catalog/README.md`.
