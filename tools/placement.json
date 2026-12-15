@@ -1,0 +1,32 @@
+{
+  "$comment": "Where the Oktagon models sit on Earth. IDOVIR stores one point per project and no rotation. Every converter reads this file, so all formats place the models the same way.",
+  "anchor": {
+    "lon": 27.341462,
+    "lat": 37.938736,
+    "source": "IDOVIR project geoLocation for project cmnlpavw901h7k27vp7suhcnw"
+  },
+  "ground": {
+    "orthometric_height_m": 17.23,
+    "vertical_datum": "EGM2008 (EPSG:3855)",
+    "source": "Copernicus GLO-30 DSM tile Copernicus_DSM_COG_10_N37_00_E027_00_DEM, sampled at the anchor with gdallocationinfo",
+    "geoid_undulation_m": 37.29,
+    "geoid_source": "PROJ transformation EPSG:4979 to EPSG:4326+3855 at the anchor",
+    "ellipsoidal_height_m": 54.52,
+    "caveat": "The DSM is the modern surface. The Roman street level differs. The model base (glTF y = 0) is placed at this height."
+  },
+  "projected": {
+    "crs": "EPSG:32635",
+    "vertical_crs": "EPSG:3855",
+    "anchor_easting": 530004.418,
+    "anchor_northing": 4199072.657
+  },
+  "axes": {
+    "$comment": "glTF is Y-up and right-handed. IDOVIR stores no heading, so the model -Z axis is assumed to point north.",
+    "east": "+x",
+    "north": "-z",
+    "up": "+y",
+    "heading_deg": 0,
+    "units": "metre",
+    "scale_factor": 1
+  }
+}

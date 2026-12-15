@@ -1,0 +1,142 @@
+<!doctype html>
+<!--
+  Local viewer for the Oktagon 3D Tiles 1.1 tilesets.
+
+  The page loads the tilesets with fetch, so a file:// URL does not work.
+  Serve the repository root over HTTP:
+
+    python3 -m http.server 8000
+
+  Then open http://localhost:8000/tools/viewer/
+
+  The page uses no Cesium ion token. OpenStreetMap gives the imagery. The
+  globe is the plain WGS 84 ellipsoid (EllipsoidTerrainProvider), so the
+  tileset heights are ellipsoidal heights.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oktagon 3D Tiles viewer</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/widgets.css" />
+    <script src="https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Cesium.js"></script>
+    <style>
+      html, body, #map { margin: 0; width: 100%; height: 100%; overflow: hidden; font: 13px/1.4 system-ui, sans-serif; }
+      #panel {
+        position: absolute; top: 8px; left: 8px; z-index: 1; max-width: 340px;
+        padding: 10px 12px; border-radius: 6px; background: rgba(20, 24, 28, 0.88); color: #eee;
+      }
+      #panel h1 { margin: 0 0 6px; font-size: 14px; }
+      #panel label { display: block; margin: 2px 0; cursor: pointer; }
+      #panel table { margin-top: 8px; border-collapse: collapse; width: 100%; }
+      #panel td { padding: 1px 4px; vertical-align: top; word-break: break-all; }
+      #panel td:first-child { color: #9ab; white-space: nowrap; word-break: normal; }
+      #status { margin-top: 6px; color: #9ab; }
+    </style>
+  </head>
+  <body>
+    <div id="map"></div>
+    <div id="panel">
+      <h1>Oktagon, Ephesus. 3D Tiles 1.1</h1>
+      <label><input type="radio" name="ts" value="tileset.json" checked /> Whole building (tileset.json)</label>
+      <label><input type="radio" name="ts" value="components.json" /> 13 components (components.json)</label>
+      <label><input type="radio" name="ts" value="unassigned.json" /> Earlier upload (unassigned.json)</label>
+      <label><input type="checkbox" id="boxes" /> Show bounding volumes</label>
+      <div id="status">Loading</div>
+      <table id="info"></table>
+    </div>
+    <script>
+      // The tilesets sit in the catalog, two folders up from this page.
+      const BASE = "../../catalog/oktagon-3d/3dtiles/";
+
+      const viewer = new Cesium.Viewer("map", {
+        baseLayer: new Cesium.ImageryLayer(
+          new Cesium.OpenStreetMapImageryProvider({ url: "https://tile.openstreetmap.org/" }),
+        ),
+        terrainProvider: new Cesium.EllipsoidTerrainProvider(),
+        baseLayerPicker: false,
+        geocoder: false,
+        animation: false,
+        timeline: false,
+        sceneModePicker: false,
+        navigationHelpButton: false,
+        infoBox: false,
+        selectionIndicator: false,
+      });
+      viewer.scene.globe.depthTestAgainstTerrain = true;
+
+      const statusEl = document.getElementById("status");
+      const infoEl = document.getElementById("info");
+      const boxesEl = document.getElementById("boxes");
+      let tileset = null;
+      // Content metadata from the tileset JSON, by GLB file name.
+      let metadataByFile = new Map();
+
+      function collectMetadata(tile, out) {
+        if (tile.content && tile.content.metadata) {
+          const file = tile.content.uri.split("/").pop();
+          out.set(file, tile.content.metadata.properties);
+        }
+        (tile.children || []).forEach((child) => collectMetadata(child, out));
+      }
+
+      function showInfo(props) {
+        infoEl.replaceChildren();
+        Object.entries(props || {}).forEach(([key, value]) => {
+          const row = infoEl.insertRow();
+          row.insertCell().textContent = key;
+          row.insertCell().textContent = String(value);
+        });
+      }
+
+      async function load(name) {
+        statusEl.textContent = "Loading " + name;
+        showInfo({});
+        if (tileset) {
+          viewer.scene.primitives.remove(tileset);
+          tileset = null;
+        }
+        try {
+          // Read the tileset JSON once more for the metadata table. This keeps
+          // the panel independent of the Cesium metadata API.
+          const json = await (await fetch(BASE + name)).json();
+          metadataByFile = new Map();
+          collectMetadata(json.root, metadataByFile);
+          tileset = await Cesium.Cesium3DTileset.fromUrl(BASE + name);
+          tileset.debugShowBoundingVolume = boxesEl.checked;
+          viewer.scene.primitives.add(tileset);
+          statusEl.textContent = name + " loaded. Click a model for its metadata.";
+          showInfo(json.metadata && json.metadata.properties);
+          await viewer.flyTo(tileset, {
+            duration: 2,
+            offset: new Cesium.HeadingPitchRange(Cesium.Math.toRadians(30), Cesium.Math.toRadians(-20), 45),
+          });
+        } catch (err) {
+          statusEl.textContent = "Load failed: " + err;
+          console.error(err);
+        }
+      }
+
+      // A pick on glTF content without feature IDs gives an object with a
+      // "content" member. A Cesium3DTileFeature also has "content".
+      new Cesium.ScreenSpaceEventHandler(viewer.scene.canvas).setInputAction((click) => {
+        const picked = viewer.scene.pick(click.position);
+        const content = picked && picked.content;
+        if (!content || !content.url) {
+          return;
+        }
+        const file = content.url.split("?")[0].split("/").pop();
+        showInfo({ file, ...(metadataByFile.get(file) || {}) });
+      }, Cesium.ScreenSpaceEventType.LEFT_CLICK);
+
+      document.querySelectorAll('input[name="ts"]').forEach((radio) => {
+        radio.addEventListener("change", () => load(radio.value));
+      });
+      boxesEl.addEventListener("change", () => {
+        if (tileset) tileset.debugShowBoundingVolume = boxesEl.checked;
+      });
+
+      load("tileset.json");
+    </script>
+  </body>
+</html>
