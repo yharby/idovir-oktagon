@@ -1,16 +1,16 @@
 # Upstream bugs found by this proof of concept
 
 Each repro was run on 2026-12-15 against the version named in the entry. A search found
-no earlier issue for any of them, so each one is now filed upstream.
+no earlier issue for any of them, so each one is now filed upstream with a fix in a pull request.
 
-| Bug | Issue |
-|---|---|
-| 1. cjval duplicate vertices | [cityjson/cjval#25](https://github.com/cityjson/cjval/issues/25) |
-| 2. CityParquet STAC item | [cityjson/duckdb-cityjson#33](https://github.com/cityjson/duckdb-cityjson/issues/33) |
-| 3. read_cityjson detection | [cityjson/duckdb-cityjson#34](https://github.com/cityjson/duckdb-cityjson/issues/34) |
-| 4. FlatCityBuf null attributes | [cityjson/flatcitybuf#89](https://github.com/cityjson/flatcitybuf/issues/89) |
-| 5. 3TZ drops content | [CesiumGS/3d-tiles-tools#221](https://github.com/CesiumGS/3d-tiles-tools/issues/221) |
-| CI_LIGHT link test in the template | [portolan-sdi/portolan-catalog-template#29](https://github.com/portolan-sdi/portolan-catalog-template/issues/29), an earlier issue with a comment from this repo |
+| Bug | Issue | Fix |
+|---|---|---|
+| 1. cjval duplicate vertices | [cityjson/cjval#25](https://github.com/cityjson/cjval/issues/25) | [#26](https://github.com/cityjson/cjval/pull/26) |
+| 2. CityParquet STAC item | [cityjson/duckdb-cityjson#33](https://github.com/cityjson/duckdb-cityjson/issues/33) | [#35](https://github.com/cityjson/duckdb-cityjson/pull/35) |
+| 3. read_cityjson detection | [cityjson/duckdb-cityjson#34](https://github.com/cityjson/duckdb-cityjson/issues/34) | [#36](https://github.com/cityjson/duckdb-cityjson/pull/36) |
+| 4. FlatCityBuf null attributes | [cityjson/flatcitybuf#89](https://github.com/cityjson/flatcitybuf/issues/89) | [#90](https://github.com/cityjson/flatcitybuf/pull/90) |
+| 5. 3TZ drops content | [CesiumGS/3d-tiles-tools#221](https://github.com/CesiumGS/3d-tiles-tools/issues/221) | [#222](https://github.com/CesiumGS/3d-tiles-tools/pull/222) |
+| CI_LIGHT link test in the template | [portolan-sdi/portolan-catalog-template#29](https://github.com/portolan-sdi/portolan-catalog-template/issues/29), an earlier issue with a comment from this repo | [#55](https://github.com/portolan-sdi/portolan-catalog-template/pull/55) |
 
 The sections below are the first drafts. The filed text differs in small wording fixes.
 
